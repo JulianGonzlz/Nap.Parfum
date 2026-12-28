@@ -4,6 +4,7 @@
 
 const brumaCanvas = document.getElementById("bruma-canvas");
 const brumaContexto = brumaCanvas.getContext("2d");
+const brumaPregunta = document.querySelector(".bruma-pregunta");
 const brumaAromas = document.getElementById("bruma-aromas");
 const brumaEstado = document.getElementById("bruma-estado");
 const brumaResultados = document.getElementById("bruma-resultados");
@@ -143,7 +144,27 @@ function animarBruma() {
 	frameBruma = requestAnimationFrame(dibujarBruma);
 }
 
+// Los textos dorados se encienden donde esta el dedo o el mouse, desde un poco antes de tocarlos.
+// Primero se miden todos y despues se cambian, para no recalcular la pagina por cada uno.
+function iluminarTextos({ clientX, clientY }) {
+	const textos = [brumaPregunta, ...brumaAromas.children].map((texto) => ({ texto, caja: texto.getBoundingClientRect() }));
+	textos.forEach(({ texto, caja }) => {
+		const x = clientX - caja.left;
+		const y = clientY - caja.top;
+		const cerca = x > -60 && x < caja.width + 60 && y > -50 && y < caja.height + 50;
+		texto.classList.toggle("iluminada", cerca);
+		if (!cerca) return;
+		texto.style.setProperty("--luz-x", `${x}px`);
+		texto.style.setProperty("--luz-y", `${y}px`);
+	});
+}
+
+function apagarTextos() {
+	inicio.querySelectorAll(".iluminada").forEach((texto) => texto.classList.remove("iluminada"));
+}
+
 function seguirPuntero(evento) {
+	iluminarTextos(evento);
 	const marco = brumaCanvas.getBoundingClientRect();
 	const x = (evento.clientX - marco.left) * escalaBruma;
 	const y = (evento.clientY - marco.top) * escalaBruma;
@@ -165,6 +186,7 @@ function empezarToque(evento) {
 }
 
 function soltarPuntero() {
+	apagarTextos();
 	punteroBruma = null;
 }
 
@@ -249,6 +271,7 @@ function iniciarBruma() {
 	inicio.addEventListener("touchstart", empezarToque, { passive: true });
 	inicio.addEventListener("touchmove", (evento) => seguirPuntero(evento.touches[0]), { passive: true });
 	inicio.addEventListener("touchend", soltarPuntero, { passive: true });
+	inicio.addEventListener("touchcancel", soltarPuntero, { passive: true });
 	document.addEventListener("visibilitychange", animarBruma);
 	new ResizeObserver(medirBruma).observe(inicio);
 	new IntersectionObserver(([entrada]) => {

@@ -41,11 +41,49 @@ body {
     z-index: -1;
 }
 
+/* Dorado suave en la pregunta y champagne, mas claro, en los aromas.
+   Una luz sigue el dedo o el mouse por dentro de las letras (js/bruma.js):
+   --luz-x y --luz-y son su posicion y --luz su intensidad, de 0 a 1. */
+@property --luz {
+    inherits: false;
+    initial-value: 0;
+    syntax: "<number>";
+}
+
+.bruma-pregunta,
+.bruma-aroma {
+    --luz: 0;
+    --oro: #C9A766;
+    --oro-claro: #E6CF9C;
+    background:
+        radial-gradient(circle 8rem at var(--luz-x, 50%) var(--luz-y, 50%), rgb(255 249 226 / var(--luz)), rgb(255 236 184 / calc(var(--luz) * 0.55)) 45%, rgb(255 236 184 / 0)),
+        linear-gradient(100deg, var(--oro), var(--oro-claro) 50%, var(--oro));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 0.6rem rgb(240 208 138 / calc(var(--luz) * 0.55)));
+    transition: --luz 0.6s ease;
+}
+
 .bruma-pregunta {
     font-size: clamp(1.7rem, 5.4vw, 3rem);
     font-weight: 400;
     line-height: 1.15;
     margin-top: clamp(2rem, 7vw, 3.25rem);
+    padding: 0.1em 0.15em 0.2em;
+}
+
+.bruma-pregunta.iluminada,
+.bruma-aroma.iluminada {
+    --luz: 1;
+}
+
+@media (forced-colors: active) {
+    .bruma-pregunta,
+    .bruma-aroma {
+        background: none;
+        color: CanvasText;
+    }
 }
 
 #bruma-aromas {
@@ -58,26 +96,27 @@ body {
 }
 
 .bruma-aroma {
-    background: transparent;
+    --oro: #D6B97C;
+    --oro-claro: #EDD9A8;
     border: 0;
-    color: var(--lilac-light);
     font-family: "Cormorant", serif;
     font-size: clamp(1.6rem, 3.6vw, 2.4rem);
     font-style: italic;
     line-height: 1.2;
     min-height: 3rem;
     padding: 0 0.25rem;
-    text-shadow: 0 0 14px rgb(var(--black-rgb) / 0.75);
-    transition: color 0.4s ease;
 }
 
 .bruma-aroma:hover,
+.bruma-aroma:focus-visible,
 .bruma-aroma[aria-pressed="true"] {
-    color: #fff;
+    --luz: 1;
 }
 
 .bruma-aroma[aria-pressed="true"] {
-    text-decoration: underline;
+    --oro: #F2E6CB;
+    --oro-claro: #FFF9E2;
+    text-decoration: underline #E6CF9C;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.3em;
 }
