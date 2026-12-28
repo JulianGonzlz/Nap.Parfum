@@ -47,7 +47,7 @@ function montarRecorrido(perfume) {
 		return;
 	}
 	contenedor.innerHTML = recorridoHTML(perfume);
-	contenedor.querySelector(".recorrido-zoom").append(crearRecorte(perfume, perfume.nombre));
+	contenedor.querySelector(".recorrido-zoom").append(crearRecorte(perfume, perfume.nombre, RECORTE_COMPLETO));
 	contenedor.querySelector(".recorrido-precios").addEventListener("click", irAPrecios);
 	recorridoActual = {
 		contenedor,
@@ -80,7 +80,7 @@ function actualizarRecorrido() {
 		etapa.style.visibility = opacidad ? "visible" : "hidden";
 		etapa.style.transform = `translateY(${-distancia * 70}px)`;
 	});
-	zoom.style.transform = `translate(-50%, -50%) scale(${1.42 - avance * 0.42})`;
+	zoom.style.transform = `translate(-50%, -50%) scale(${1.22 - avance * 0.22})`;
 	liquido.setAttribute("transform", `translate(${avance * 80} ${122 - avance * 74})`);
 }
 

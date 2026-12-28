@@ -12,7 +12,8 @@ const movimientoReducido = window.matchMedia("(prefers-reduced-motion: reduce)")
 
 const COLOR_BRUMA = [205, 180, 232];
 const CANTIDAD_RESULTADOS = 4;
-const RECORTE_GENERAL = [1, 0, 0.27, 0.55];
+const RECORTE_GENERAL = [1, 0.05, 0.12, 0.9];
+const RECORTE_COMPLETO = [1, 0, 0.04, 1];
 
 let particulas = [];
 let colorBruma = COLOR_BRUMA;
@@ -26,13 +27,13 @@ let brumaVisible = true;
 const manchaBruma = crearMancha();
 
 // Foto recortada al frasco. perfume.recorte = [numero de foto, x, y, ancho] en fracciones de la foto.
-// Si un perfume nuevo todavia no lo tiene, se usa un encuadre general.
+// Las fotos unificadas (assets/Unificadas) no lo necesitan: usan el encuadre general.
 // Los estilos se asignan desde JavaScript porque la politica de seguridad no admite estilos en el HTML.
-function crearRecorte(perfume, alt) {
+function crearRecorte(perfume, alt, general = RECORTE_GENERAL) {
 	const marco = document.createElement("div");
 	marco.className = "recorte";
 	if (!perfume.imagenes || !perfume.imagenes.length) return marco;
-	const [numero, x, y, ancho] = Array.isArray(perfume.recorte) ? perfume.recorte : RECORTE_GENERAL;
+	const [numero, x, y, ancho] = Array.isArray(perfume.recorte) ? perfume.recorte : general;
 	const alto = ancho * 0.9375; // Marco 4:5 sobre una foto 3:4.
 	const imagen = document.createElement("img");
 	imagen.src = perfume.imagenes[numero - 1] || perfume.imagenes[0];

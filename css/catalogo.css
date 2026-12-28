@@ -56,10 +56,10 @@ h2 {
 .image-indicator {
     background: rgb(var(--black-rgb) / 0.75);
     border-radius: 999px;
-    bottom: clamp(1.3rem, 4vw, 1.75rem);
+    top: 0.4rem;
     color: var(--text);
     font-size: 0.75rem;
-    padding: 0.25rem 0.5rem;
+    padding: 0.1rem 0.5rem;
     position: absolute;
     right: 0.5rem;
 }
