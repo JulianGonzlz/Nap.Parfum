@@ -36,21 +36,21 @@ svg {
 }
 
 :root {
-    --black: #0A0A0D;
-    --black-2: #141018;
-    --black-3: #1C1622;
-    --lilac: #C9AEE0;
-    --lilac-light: #E9DFF7;
-    --violet-deep: #4A3868;
-    --text: #EDE7F5;
-    --text-dim: #9C8FB5;
-    --black-2-rgb: 20 16 24;
-    --black-3-rgb: 28 22 34;
-    --black-rgb: 10 10 13;
-    --lilac-rgb: 201 174 224;
-    --lilac-light-rgb: 233 223 247;
-    --hairline: rgba(201, 174, 224, 0.12);
-    --brand-gradient: linear-gradient(135deg, #E9DFF7 0%, #C9AEE0 35%, #8E72B8 65%, #C9AEE0 100%);
+    --black: #150E20;
+    --black-2: #1E152D;
+    --black-3: #2A1E3D;
+    --lilac: #CDB4E8;
+    --lilac-light: #EDE4FA;
+    --violet-deep: #56407A;
+    --text: #F0EAF8;
+    --text-dim: #AC9FC4;
+    --black-2-rgb: 30 21 45;
+    --black-3-rgb: 42 30 61;
+    --black-rgb: 21 14 32;
+    --lilac-rgb: 205 180 232;
+    --lilac-light-rgb: 237 228 250;
+    --hairline: rgb(var(--lilac-rgb) / 0.12);
+    --brand-gradient: linear-gradient(135deg, #EDE4FA 0%, #CDB4E8 35%, #9A7CC6 65%, #CDB4E8 100%);
 }
 
 /* Vidrio reutilizable para superficies flotantes, con respaldo opaco si no hay blur. */

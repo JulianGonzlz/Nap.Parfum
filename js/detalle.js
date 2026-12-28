@@ -31,6 +31,7 @@ function crearDetalleHTML(perfume) {
 			<button class="detalle-volver" type="button">← Volver</button>
 			<button class="detalle-compartir" type="button">Compartir</button>
 		</div>
+		<div class="recorrido"></div>
 		<article class="detalle-ficha">
 			<div class="detalle-galeria">${galeriaHTML(perfume)}</div>
 			<div class="detalle-info">
@@ -57,7 +58,9 @@ function abrirDetalle(perfumeId) {
 	detalleContainer.querySelectorAll(".detalle-miniatura").forEach((boton) => boton.addEventListener("click", cambiarImagenDetalle));
 	conectarBotonesCarrito(detalleContainer);
 	cerrarDrawers();
+	montarRecorrido(perfume);
 	sincronizarURL(cambiarVista("detalle"));
+	actualizarRecorrido();
 }
 
 // Las tarjetas enlazan a "?perfume=id": el click normal abre la ficha sin recargar la pagina,

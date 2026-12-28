@@ -131,15 +131,15 @@
 }
 
 #cart-back-button {
-    background: rgba(201, 174, 224, 0.06);
-    border: 1px solid rgba(201, 174, 224, 0.45);
+    background: rgb(var(--lilac-rgb) / 0.06);
+    border: 1px solid rgb(var(--lilac-rgb) / 0.45);
     color: var(--lilac-light);
     text-align: left;
     transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 #cart-back-button:hover {
-    background: rgba(201, 174, 224, 0.16);
+    background: rgb(var(--lilac-rgb) / 0.16);
     border-color: var(--lilac);
     transform: translateX(-2px);
 }

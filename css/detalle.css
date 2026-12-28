@@ -25,7 +25,7 @@
 .detalle-volver,
 .detalle-compartir {
     background: transparent;
-    border: 1px solid rgba(201, 174, 224, 0.3);
+    border: 1px solid rgb(var(--lilac-rgb) / 0.3);
     border-radius: 999px;
     color: var(--lilac-light);
     padding: 0.45rem 1rem;
@@ -34,7 +34,7 @@
 
 .detalle-volver:hover,
 .detalle-compartir:hover {
-    background: rgba(201, 174, 224, 0.1);
+    background: rgb(var(--lilac-rgb) / 0.1);
     border-color: var(--lilac);
 }
 

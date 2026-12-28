@@ -11,11 +11,34 @@ const RANGOS_PRECIO = [
 	{ clave: "mas-100000", etiqueta: "Más de $100.000", test: (precio) => precio > 100000 },
 ];
 
+// Tipos de aroma. "test" se compara con las notas y acordes en minuscula y sin acentos;
+// "color" es el que toma la bruma de la portada al elegirlo.
+const AROMAS = [
+	{ clave: "dulces", etiqueta: "Vainilla y dulces", color: [240, 214, 170], test: /vainill|caramel|praline|miel|azucar|tofe|leche|creme|s'mores|dulce|goloso/ },
+	{ clave: "citricos", etiqueta: "Cítricos", color: [214, 226, 140], test: /bergamota|limon|\blima\b|mandarina|naranja|toronja|citric|petit grain/ },
+	{ clave: "flores", etiqueta: "Flores", color: [232, 170, 214], test: /jazmin|^rosas?\b|lavanda|gardenia|azahar|flor|geranio|iris|violeta|heliotropo|lirio|ylang|frangipani/ },
+	{ clave: "frutas", etiqueta: "Frutas", color: [240, 150, 160], test: /manzana|\bpina|ciruela|melon|grosella|frut|fresa|mirabel|bayas rojas|\bpera\b|frambuesa|lichi|durazno|mango|maracuya|pitahaya|higo|\bcoco\b/ },
+	{ clave: "especias", etiqueta: "Especias", color: [232, 150, 96], test: /canela|cardamomo|pimienta|jengibre|moscada|\banis|azafran|curcuma|especia/ },
+	{ clave: "maderas", etiqueta: "Maderas", color: [190, 160, 130], test: /cedro|vetiver|sandalo|madera|pachuli|\boud\b|abedul|abeto/ },
+	{ clave: "cafe", etiqueta: "Café y cacao", color: [196, 134, 96], test: /cafe|cacao|chocolate/ },
+];
+
+// Todas las notas de un perfume, sin importar la etapa, mas sus acordes principales.
+function listarNotas(perfume) {
+	const acordes = Array.isArray(perfume.acordes) ? perfume.acordes : [];
+	return [...Object.values(perfume.notas || {}).flat(), ...acordes].map(String);
+}
+
+function notasDeAroma(perfume, aroma) {
+	return listarNotas(perfume).filter((nota) => aroma.test.test(nota.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()));
+}
+
 // Devuelve el Set de estado correspondiente a un grupo de filtro del panel.
 function conjuntoDeGrupo(grupo) {
 	if (grupo === "categoria") return categoriasActivas;
 	if (grupo === "genero") return generosActivos;
 	if (grupo === "marca") return marcasActivas;
+	if (grupo === "aroma") return aromasActivos;
 	return preciosActivos;
 }
 
@@ -23,12 +46,13 @@ function capitalizar(texto) {
 	return texto.charAt(0).toUpperCase() + texto.slice(1);
 }
 
-const GRUPOS_FILTRO = ["categoria", "genero", "marca", "precio"];
+const GRUPOS_FILTRO = ["categoria", "aroma", "genero", "marca", "precio"];
 
 // Indica si un perfume coincide con alguno de los valores (Set) de un grupo de filtro.
 function coincideGrupo(grupo, perfume, valores) {
 	if (grupo === "categoria") return valores.has(perfume.categoria);
 	if (grupo === "marca") return valores.has(perfume.marca);
+	if (grupo === "aroma") return AROMAS.some((aroma) => valores.has(aroma.clave) && notasDeAroma(perfume, aroma).length > 0);
 	// Los perfumes unisex aparecen también al filtrar Masculino o Femenino.
 	if (grupo === "genero") {
 		return valores.has(perfume.genero) ||
@@ -66,6 +90,10 @@ function nombreCategoria(categoria) {
 function etiquetaDeValor(grupo, valor) {
 	if (grupo === "categoria") return nombreCategoria(valor);
 	if (grupo === "genero") return capitalizar(valor);
+	if (grupo === "aroma") {
+		const aroma = AROMAS.find((item) => item.clave === valor);
+		return aroma ? aroma.etiqueta : valor;
+	}
 	if (grupo === "precio") {
 		const rango = RANGOS_PRECIO.find((item) => item.clave === valor);
 		return rango ? rango.etiqueta : valor;
@@ -96,6 +124,7 @@ function ordenarPerfumes(lista) {
 function construirTituloCatalogo() {
 	const partes = ["Catálogo"];
 	if (categoriasActivas.size) partes.push([...categoriasActivas].map(nombreCategoria).join(", "));
+	if (aromasActivos.size) partes.push([...aromasActivos].map((valor) => etiquetaDeValor("aroma", valor)).join(", "));
 	if (marcasActivas.size) partes.push([...marcasActivas].join(", "));
 	if (generosActivos.size) partes.push([...generosActivos].map(capitalizar).join(", "));
 	if (preciosActivos.size) {
@@ -170,6 +199,8 @@ function renderizarFiltros() {
 	const categorias = [...new Set(perfumes.map((perfume) => perfume.categoria))];
 	filtroCategoriaContenedor.innerHTML = categorias.map((categoria) => opcionFiltroHTML("categoria", categoria, nombreCategoria(categoria))).join("");
 
+	filtroAromaContenedor.innerHTML = AROMAS.map((aroma) => opcionFiltroHTML("aroma", aroma.clave, aroma.etiqueta)).join("");
+
 	const generos = [...new Set(perfumes.map((perfume) => perfume.genero))];
 	filtroGeneroContenedor.innerHTML = generos.map((genero) => opcionFiltroHTML("genero", genero, capitalizar(genero))).join("");
 
@@ -236,14 +267,14 @@ function sincronizarCheckboxesFiltro() {
 
 // Actualiza los badges por grupo y muestra "Limpiar filtros" solo si hay alguno activo.
 function actualizarResumenFiltros() {
-	const conteos = { categoria: categoriasActivas.size, genero: generosActivos.size, marca: marcasActivas.size, precio: preciosActivos.size };
+	const conteos = { categoria: categoriasActivas.size, genero: generosActivos.size, marca: marcasActivas.size, precio: preciosActivos.size, aroma: aromasActivos.size };
 	document.querySelectorAll(".filtro-grupo").forEach((grupo) => {
 		const badge = grupo.querySelector(".filtro-badge");
 		const cantidad = conteos[grupo.dataset.grupo] || 0;
 		badge.textContent = cantidad ? String(cantidad) : "";
 		badge.hidden = cantidad === 0;
 	});
-	const totalFiltros = conteos.categoria + conteos.genero + conteos.marca + conteos.precio;
+	const totalFiltros = conteos.categoria + conteos.genero + conteos.marca + conteos.precio + conteos.aroma;
 	limpiarFiltrosButton.hidden = totalFiltros === 0;
 }
 
@@ -259,6 +290,7 @@ function reiniciarFiltros() {
 	generosActivos.clear();
 	marcasActivas.clear();
 	preciosActivos.clear();
+	aromasActivos.clear();
 	sincronizarCheckboxesFiltro();
 }
 
@@ -274,7 +306,7 @@ function verTodosLosPerfumes() {
 // Conecta los listeners de los botones de filtro
 function conectarFiltros() {
 	document.querySelectorAll(".filtro-toggle").forEach((boton) => boton.addEventListener("click", alternarGrupoFiltro));
-	[filtroCategoriaContenedor, filtroGeneroContenedor, filtroMarcaContenedor, filtroPrecioContenedor].forEach((contenedor) => contenedor.addEventListener("change", manejarCambioFiltro));
+	[filtroCategoriaContenedor, filtroGeneroContenedor, filtroMarcaContenedor, filtroPrecioContenedor, filtroAromaContenedor].forEach((contenedor) => contenedor.addEventListener("change", manejarCambioFiltro));
 }
 
 // Maneja la búsqueda con debounce simple para evitar filtrados excesivos.
@@ -317,6 +349,7 @@ async function cargarPerfumes() {
 		if (!Array.isArray(datos)) throw new Error("Formato de catalogo invalido");
 		perfumes = datos;
 		renderizarFiltros();
+		iniciarBruma();
 		mostrarPerfumes(perfumes.filter((perfume) => perfume.featured === true), featuredContainer);
 		// La direccion puede traer una vista para abrir (catalogo filtrado, detalle o preguntas).
 		restaurarDesdeURL();

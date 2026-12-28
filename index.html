@@ -32,6 +32,7 @@
     <link rel="stylesheet" href="css/carrito.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/interacciones.css">
 </head>
 <body>
     <header class="glass">
@@ -66,6 +67,13 @@
                         <span class="filtro-badge" aria-hidden="true" hidden></span>
                     </button>
                     <div id="filtro-categoria" class="filtro-opciones"></div>
+                </div>
+                <div class="filtro-grupo" data-grupo="aroma">
+                    <button class="filtro-toggle" type="button" aria-expanded="false">
+                        <span>Aroma</span>
+                        <span class="filtro-badge" aria-hidden="true" hidden></span>
+                    </button>
+                    <div id="filtro-aroma" class="filtro-opciones"></div>
                 </div>
                 <div class="filtro-grupo" data-grupo="genero">
                     <button class="filtro-toggle" type="button" aria-expanded="false">
@@ -113,8 +121,14 @@
     <main>
         <section id="inicio">
             <!-- Hero de bienvenida y presentacion de NAP Parfum. -->
+            <canvas id="bruma-canvas" aria-hidden="true"></canvas>
             <p class="tagline">El arte de encontrar tu aroma</p>
             <h1>NAP Parfum</h1>
+            <h2 class="bruma-pregunta">¿A qué querés oler?</h2>
+            <div id="bruma-aromas" role="group" aria-label="Tipos de aroma"></div>
+            <p id="bruma-estado" role="status">Deslizá por la bruma y elegí un aroma.</p>
+            <div id="bruma-resultados"></div>
+            <button id="bruma-ver-todos" type="button" hidden>Ver en el catálogo</button>
         </section>
 
         <section id="destacados">
@@ -216,6 +230,8 @@
     <script src="js/cards.js" defer></script>
     <script src="js/cart.js" defer></script>
     <script src="js/filters.js" defer></script>
+    <script src="js/bruma.js" defer></script>
+    <script src="js/recorrido.js" defer></script>
     <script src="js/detalle.js" defer></script>
     <script src="js/navegacion.js" defer></script>
     <script src="js/header.js" defer></script>

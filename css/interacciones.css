@@ -1,0 +1,333 @@
+/* BRUMA DE LA PORTADA Y RECORRIDO DE LA FICHA */
+
+/* "clip" recorta igual que "hidden", pero deja funcionar la escena fija del recorrido. */
+body {
+    overflow-x: clip;
+}
+
+.recorte {
+    aspect-ratio: 4 / 5;
+    background: var(--black-3);
+    display: block;
+    overflow: hidden;
+    position: relative;
+}
+
+.recorte img {
+    height: auto;
+    max-width: none;
+    position: absolute;
+}
+
+/* BRUMA */
+#inicio {
+    isolation: isolate;
+    min-height: calc(100vh - clamp(4rem, 12vw, 5.5rem));
+    min-height: calc(100svh - clamp(4rem, 12vw, 5.5rem));
+    overflow: hidden;
+    padding-bottom: clamp(2rem, 6vw, 3.5rem);
+    padding-top: clamp(1.5rem, 5vw, 3rem);
+    position: relative;
+}
+
+#bruma-canvas {
+    height: 100%;
+    inset: 0;
+    max-width: none;
+    opacity: 0.5;
+    pointer-events: none;
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+}
+
+.bruma-pregunta {
+    font-size: clamp(1.7rem, 5.4vw, 3rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-top: clamp(2rem, 7vw, 3.25rem);
+}
+
+#bruma-aromas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem clamp(1rem, 3vw, 2.3rem);
+    justify-content: center;
+    margin-top: clamp(0.75rem, 3vw, 1.5rem);
+    max-width: 54rem;
+}
+
+.bruma-aroma {
+    background: transparent;
+    border: 0;
+    color: var(--lilac-light);
+    font-family: "Cormorant", serif;
+    font-size: clamp(1.6rem, 3.6vw, 2.4rem);
+    font-style: italic;
+    line-height: 1.2;
+    min-height: 3rem;
+    padding: 0 0.25rem;
+    text-shadow: 0 0 14px rgb(var(--black-rgb) / 0.75);
+    transition: color 0.4s ease;
+}
+
+.bruma-aroma:hover,
+.bruma-aroma[aria-pressed="true"] {
+    color: #fff;
+}
+
+.bruma-aroma[aria-pressed="true"] {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.3em;
+}
+
+.bruma-aroma:focus-visible,
+#bruma-ver-todos:focus-visible,
+.recorrido-precios:focus-visible {
+    outline: 2px solid var(--lilac);
+    outline-offset: 3px;
+}
+
+#bruma-estado {
+    margin-top: 1rem;
+}
+
+#bruma-resultados {
+    --columnas: 2;
+    --separacion: clamp(0.75rem, 2vw, 1.6rem);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem var(--separacion);
+    justify-content: center;
+    margin-top: 1.5rem;
+    max-width: 65rem;
+    text-align: left;
+    width: 100%;
+}
+
+#bruma-resultados:empty {
+    display: none;
+}
+
+.bruma-perfume {
+    animation: surgir 1.3s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    display: block;
+    flex: 0 0 calc((100% - (var(--columnas) - 1) * var(--separacion)) / var(--columnas));
+}
+
+.bruma-perfume .recorte {
+    border-radius: 14px;
+}
+
+.bruma-perfume .perfume-name {
+    display: block;
+    line-height: 1.2;
+    margin: 0.75rem 0 0.25rem;
+}
+
+.bruma-notas,
+.bruma-precio {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 400;
+}
+
+#bruma-ver-todos {
+    background: rgb(var(--black-rgb) / 0.35);
+    border: 1px solid var(--lilac);
+    border-radius: 999px;
+    color: var(--lilac-light);
+    margin-top: 1.75rem;
+    min-height: 3rem;
+    padding: 0.5rem 1.5rem;
+}
+
+#bruma-ver-todos:hover {
+    background: var(--violet-deep);
+}
+
+@keyframes surgir {
+    from {
+        opacity: 0;
+        transform: translateY(34px) scale(0.94);
+    }
+}
+
+@media (min-width: 768px) {
+    #bruma-resultados {
+        --columnas: 4;
+    }
+}
+
+/* RECORRIDO */
+.recorrido {
+    height: 300vh;
+    height: 300svh;
+    margin: 0 calc(50% - 50vw) clamp(1.5rem, 5vw, 3rem);
+    position: relative;
+}
+
+.recorrido-escena {
+    background: var(--black);
+    display: grid;
+    grid-template-rows: 54% 46%;
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+}
+
+.recorrido-foto {
+    overflow: hidden;
+    position: relative;
+}
+
+.recorrido-foto::after {
+    background: linear-gradient(rgb(var(--black-rgb) / 0) 60%, var(--black));
+    content: "";
+    inset: 0;
+    position: absolute;
+}
+
+.recorrido-zoom {
+    left: 50%;
+    position: absolute;
+    top: 50%;
+    width: max(100%, 43.2vh);
+    will-change: transform;
+}
+
+.recorrido-textos {
+    position: relative;
+}
+
+.recorrido-etapa {
+    display: flex;
+    flex-direction: column;
+    inset: 0;
+    opacity: 0;
+    padding: 0.5rem 6.5rem 4.5rem 1.25rem;
+    position: absolute;
+    will-change: opacity, transform;
+}
+
+.recorrido-etapa h2 {
+    font-size: clamp(2rem, 5.4vw, 4rem);
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+}
+
+.recorrido-etapa h3 {
+    color: var(--lilac);
+    font-family: "Cormorant", serif;
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    font-style: italic;
+    font-weight: 400;
+    margin-bottom: 0.6rem;
+}
+
+.recorrido-etapa p {
+    color: var(--text-dim);
+}
+
+.recorrido-etapa ul {
+    color: var(--lilac-light);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(1.5rem, 3vw, 2.6rem);
+    line-height: 1.15;
+    list-style: none;
+}
+
+.recorrido-etapa ul:not(.muchas) li + li {
+    margin-top: 0.35em;
+}
+
+/* Las etapas con muchas notas se escriben de corrido para que entren en la pantalla. */
+.recorrido-etapa .muchas {
+    font-size: clamp(1.15rem, 2.1vw, 1.8rem);
+    line-height: 1.4;
+}
+
+.recorrido-etapa .muchas li {
+    display: inline;
+}
+
+.recorrido-etapa .muchas li:not(:last-child)::after {
+    content: ", ";
+}
+
+.recorrido-frasco {
+    color: var(--lilac);
+    bottom: 5.5rem;
+    height: 7rem;
+    position: absolute;
+    right: 1.1rem;
+    width: auto;
+}
+
+.recorrido-precios {
+    background: rgb(var(--black-rgb) / 0.6);
+    border: 1px solid var(--lilac);
+    border-radius: 999px;
+    bottom: 1.25rem;
+    color: var(--lilac-light);
+    left: 1.25rem;
+    min-height: 2.75rem;
+    padding: 0.4rem 1.25rem;
+    position: absolute;
+}
+
+.recorrido-precios:hover {
+    background: var(--violet-deep);
+}
+
+@media (min-width: 768px) {
+    .recorrido {
+        height: 360vh;
+    }
+
+    .recorrido-escena {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 100%;
+    }
+
+    .recorrido-foto::after {
+        background: linear-gradient(90deg, rgb(var(--black-rgb) / 0) 55%, var(--black));
+    }
+
+    .recorrido-zoom {
+        width: max(100%, 80vh);
+    }
+
+    .recorrido-etapa {
+        justify-content: center;
+        padding: 1.5rem clamp(8rem, 17vw, 13rem) 1.5rem clamp(1.25rem, 4vw, 4rem);
+    }
+
+    .recorrido-frasco {
+        bottom: auto;
+        height: min(27vh, 12rem);
+        right: clamp(1rem, 3vw, 3rem);
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .recorrido-precios {
+        bottom: 2rem;
+        left: calc(50% + clamp(1.25rem, 4vw, 4rem));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bruma-perfume,
+    .tagline,
+    #inicio h1 {
+        animation: none;
+    }
+
+    #bruma-canvas {
+        display: none;
+    }
+}

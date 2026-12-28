@@ -54,7 +54,7 @@ h2 {
 }
 
 .image-indicator {
-    background: rgba(10, 10, 13, 0.75);
+    background: rgb(var(--black-rgb) / 0.75);
     border-radius: 999px;
     bottom: clamp(1.3rem, 4vw, 1.75rem);
     color: var(--text);
@@ -80,7 +80,7 @@ h2 {
 
 .perfume-card:hover {
     border-color: var(--lilac);
-    box-shadow: 0 0 25px rgba(201, 174, 224, 0.15);
+    box-shadow: 0 0 25px rgb(var(--lilac-rgb) / 0.15);
     transform: translateY(-3px);
 }
 
@@ -233,7 +233,7 @@ h2 {
 
 #orden-select {
     background: var(--black-3);
-    border: 1px solid rgba(201, 174, 224, 0.3);
+    border: 1px solid rgb(var(--lilac-rgb) / 0.3);
     border-radius: 999px;
     color: var(--lilac-light);
     cursor: pointer;
@@ -263,8 +263,8 @@ h2 {
 
 .filtro-activo {
     align-items: center;
-    background: rgba(201, 174, 224, 0.1);
-    border: 1px solid rgba(201, 174, 224, 0.3);
+    background: rgb(var(--lilac-rgb) / 0.1);
+    border: 1px solid rgb(var(--lilac-rgb) / 0.3);
     border-radius: 999px;
     color: var(--lilac-light);
     display: inline-flex;
@@ -276,7 +276,7 @@ h2 {
 }
 
 .filtro-activo:hover {
-    background: rgba(201, 174, 224, 0.2);
+    background: rgb(var(--lilac-rgb) / 0.2);
     border-color: var(--lilac);
 }
 
@@ -316,7 +316,7 @@ h2 {
 
 #search-input {
     background: rgba(var(--black-3-rgb) / 0.5);
-    border: 1px solid rgba(201, 174, 224, 0.3);
+    border: 1px solid rgb(var(--lilac-rgb) / 0.3);
     border-radius: 999px;
     color: var(--lilac-light);
     font-family: inherit;
@@ -328,19 +328,19 @@ h2 {
 }
 
 #search-input::placeholder {
-    color: rgba(201, 174, 224, 0.55);
+    color: rgb(var(--lilac-rgb) / 0.55);
 }
 
 #search-input:focus {
     background: rgba(var(--black-3-rgb) / 0.7);
-    border-color: rgba(201, 174, 224, 0.6);
-    box-shadow: 0 0 12px rgba(201, 174, 224, 0.2), inset 0 1px 0 rgba(233, 223, 247, 0.1);
+    border-color: rgb(var(--lilac-rgb) / 0.6);
+    box-shadow: 0 0 12px rgb(var(--lilac-rgb) / 0.2), inset 0 1px 0 rgb(var(--lilac-light-rgb) / 0.1);
     outline: none;
 }
 
 #search-input:hover:not(:focus) {
     background: rgba(var(--black-3-rgb) / 0.6);
-    border-color: rgba(201, 174, 224, 0.4);
+    border-color: rgb(var(--lilac-rgb) / 0.4);
 }
 
 /* Capa fija del tamaño exacto de la pantalla que contiene a los dos drawers.
@@ -361,8 +361,8 @@ h2 {
 
 /* Menu lateral con filtros */
 #menu-lateral {
-    background: linear-gradient(180deg, rgba(20, 16, 24, 0.96) 0%, rgba(13, 10, 18, 0.96) 100%);
-    border: 1px solid rgba(201, 174, 224, 0.18);
+    background: linear-gradient(180deg, rgb(var(--black-2-rgb) / 0.96) 0%, rgb(var(--black-rgb) / 0.96) 100%);
+    border: 1px solid rgb(var(--lilac-rgb) / 0.18);
     border-radius: 0 1.5rem 1.5rem 0;
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
     display: flex;
@@ -389,8 +389,8 @@ h2 {
 }
 
 #close-menu {
-    background: rgba(201, 174, 224, 0.08);
-    border: 1px solid rgba(201, 174, 224, 0.25);
+    background: rgb(var(--lilac-rgb) / 0.08);
+    border: 1px solid rgb(var(--lilac-rgb) / 0.25);
     border-radius: 999px;
     color: var(--lilac-light);
     float: right;
@@ -418,7 +418,7 @@ h2 {
 }
 
 .filter-button {
-    background: rgba(201, 174, 224, 0.05);
+    background: rgb(var(--lilac-rgb) / 0.05);
     border: 1px solid transparent;
     border-radius: 0.9rem;
     color: var(--text);
@@ -430,8 +430,8 @@ h2 {
 }
 
 .filter-button:hover {
-    background: rgba(201, 174, 224, 0.12);
-    border-color: rgba(201, 174, 224, 0.26);
+    background: rgb(var(--lilac-rgb) / 0.12);
+    border-color: rgb(var(--lilac-rgb) / 0.26);
     color: var(--lilac-light);
     transform: translateX(2px);
 }
@@ -467,15 +467,15 @@ h2 {
 /* Cada grupo colapsable (Género / Marca / Precio). */
 .filtro-grupo {
     background: rgb(var(--black-3-rgb) / 0.35);
-    border: 1px solid rgba(201, 174, 224, 0.16);
+    border: 1px solid rgb(var(--lilac-rgb) / 0.16);
     border-radius: 0.95rem;
     overflow: hidden;
     transition: border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
 }
 
 .filtro-grupo.desplegado {
-    background: rgba(201, 174, 224, 0.07);
-    border-color: rgba(201, 174, 224, 0.34);
+    background: rgb(var(--lilac-rgb) / 0.07);
+    border-color: rgb(var(--lilac-rgb) / 0.34);
     box-shadow: 0 8px 24px rgb(var(--black-rgb) / 0.28);
 }
 
@@ -536,7 +536,7 @@ h2 {
     overflow-y: auto;
     padding: 0 0.55rem;
     pointer-events: none;
-    scrollbar-color: rgba(201, 174, 224, 0.4) transparent;
+    scrollbar-color: rgb(var(--lilac-rgb) / 0.4) transparent;
     scrollbar-width: thin;
     transition: max-height 0.3s ease, opacity 0.25s ease, padding 0.3s ease;
 }
@@ -546,7 +546,7 @@ h2 {
 }
 
 .filtro-opciones::-webkit-scrollbar-thumb {
-    background: rgba(201, 174, 224, 0.35);
+    background: rgb(var(--lilac-rgb) / 0.35);
     border-radius: 999px;
 }
 
@@ -576,12 +576,12 @@ h2 {
 }
 
 .filtro-opcion:hover {
-    background: rgba(201, 174, 224, 0.1);
+    background: rgb(var(--lilac-rgb) / 0.1);
     color: var(--lilac-light);
 }
 
 .filtro-opcion:has(input:checked) {
-    background: rgba(201, 174, 224, 0.13);
+    background: rgb(var(--lilac-rgb) / 0.13);
     color: var(--lilac-light);
 }
 
@@ -590,7 +590,7 @@ h2 {
     -webkit-appearance: none;
     appearance: none;
     background: rgb(var(--black-rgb) / 0.35);
-    border: 1.5px solid rgba(201, 174, 224, 0.45);
+    border: 1.5px solid rgb(var(--lilac-rgb) / 0.45);
     border-radius: 0.4rem;
     cursor: pointer;
     display: grid;
@@ -644,7 +644,7 @@ h2 {
 }
 
 #overlay {
-    background: rgba(10, 10, 13, 0.7);
+    background: rgb(var(--black-rgb) / 0.7);
     inset: 0;
     position: fixed;
     z-index: 2;

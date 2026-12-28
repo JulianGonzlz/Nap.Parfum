@@ -10,7 +10,7 @@ const SECCIONES_POR_VISTA = {
 };
 
 // Nombre de cada grupo de filtro en la direccion (?vista=catalogo&tipo=arabe&marca=Lattafa).
-const PARAMETROS_FILTRO = { categoria: "tipo", genero: "genero", marca: "marca", precio: "precio" };
+const PARAMETROS_FILTRO = { categoria: "tipo", genero: "genero", marca: "marca", precio: "precio", aroma: "aroma" };
 
 // El scroll de cada vista se restaura a mano desde el historial.
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
@@ -25,6 +25,7 @@ function cambiarVista(vista) {
 		secciones.forEach((seccion) => seccion.classList.toggle("oculto", nombre !== vista));
 	});
 	vistaActual = vista;
+	animarBruma();
 	if (registrar) irAlComienzoDeVista();
 	return esVistaNueva;
 }
