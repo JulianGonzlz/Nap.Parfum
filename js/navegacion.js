@@ -3,7 +3,7 @@
    enlaces se puedan compartir y el boton "atras" del navegador funcione dentro del sitio. */
 
 const SECCIONES_POR_VISTA = {
-	inicio: [inicio, destacados],
+	inicio: [inicio, destacados, preguntasFrecuentes],
 	catalogo: [catalogo],
 	faq: [preguntasFrecuentes],
 	detalle: [detalle],
@@ -21,8 +21,9 @@ function cambiarVista(vista) {
 	const registrar = esVistaNueva && !restaurandoHistorial;
 	// Antes de salir se anota el scroll en la entrada actual para recuperarlo al volver atras.
 	if (registrar) escribirHistorial("replaceState", { ...history.state, scroll: window.scrollY }, location.href);
-	Object.entries(SECCIONES_POR_VISTA).forEach(([nombre, secciones]) => {
-		secciones.forEach((seccion) => seccion.classList.toggle("oculto", nombre !== vista));
+	// Las preguntas frecuentes estan en dos vistas: se mira si la seccion pertenece a la pedida.
+	Object.values(SECCIONES_POR_VISTA).flat().forEach((seccion) => {
+		seccion.classList.toggle("oculto", !SECCIONES_POR_VISTA[vista].includes(seccion));
 	});
 	vistaActual = vista;
 	animarBruma();

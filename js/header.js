@@ -41,6 +41,22 @@ function volverAlInicio() {
 	sincronizarURL(cambiarVista("inicio"));
 }
 
+// Deja una sola respuesta abierta a la vez. Si al cerrarse la anterior la pregunta elegida
+// queda tapada por el encabezado, se acomoda la pagina para que se siga viendo.
+function manejarPreguntaAbierta(evento) {
+	const abierta = evento.target;
+	if (!abierta.open) return;
+	preguntasFrecuentes.querySelectorAll(".faq-item[open]").forEach((pregunta) => {
+		if (pregunta !== abierta) pregunta.open = false;
+	});
+	setTimeout(() => {
+		const falta = abierta.getBoundingClientRect().top - header.offsetHeight - 12;
+		if (!abierta.open || falta >= 0) return;
+		const suave = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+		window.scrollBy({ top: falta, behavior: suave ? "smooth" : "auto" });
+	}, 400);
+}
+
 // Muestra solo la pantalla de preguntas frecuentes, se abre desde el menu lateral.
 function abrirPreguntasFrecuentes() {
 	cerrarMenu();
