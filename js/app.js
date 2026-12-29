@@ -7,7 +7,6 @@ cartButton.addEventListener("click", mostrarCarrito);
 cartBackButton.addEventListener("click", cerrarCarrito);
 closeMenuButton.addEventListener("click", cerrarMenu);
 menuHomeButton.addEventListener("click", manejarClickInicioMenu);
-menuFaqButton.addEventListener("click", abrirPreguntasFrecuentes);
 // "toggle" no sube por la pagina: se escucha en la fase de captura.
 preguntasFrecuentes.addEventListener("toggle", manejarPreguntaAbierta, true);
 verTodosButton.addEventListener("click", verTodosLosPerfumes);

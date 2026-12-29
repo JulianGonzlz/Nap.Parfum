@@ -57,7 +57,7 @@ function manejarPreguntaAbierta(evento) {
 	}, 400);
 }
 
-// Muestra solo la pantalla de preguntas frecuentes, se abre desde el menu lateral.
+// Muestra solo la pantalla de preguntas frecuentes, se abre con la direccion ?vista=faq.
 function abrirPreguntasFrecuentes() {
 	cerrarMenu();
 	sincronizarURL(cambiarVista("faq"));

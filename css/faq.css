@@ -1,8 +1,4 @@
 /* PREGUNTAS FRECUENTES */
-.menu-faq {
-    margin-bottom: 1.5rem;
-}
-
 #preguntas-frecuentes {
     background: radial-gradient(ellipse 55% 45% at 50% 50%, rgb(var(--black-3-rgb) / 0.7), transparent);
     padding: clamp(2.5rem, 9vw, 5rem) clamp(1rem, 4vw, 2rem) clamp(2.5rem, 8vw, 4rem);
