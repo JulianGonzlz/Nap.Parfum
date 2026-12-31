@@ -6,6 +6,11 @@ function etiquetaClasificacion(perfume) {
 	return `${nombreCategoria(perfume.categoria)} · ${perfume.marca} · ${capitalizar(String(perfume.genero ?? ""))}`;
 }
 
+// Para que momento va el perfume; si no tiene la ocasion cargada, no aparece la linea.
+function ocasionHTML(perfume) {
+	return perfume.ocasion ? `<p class="ocasion"><strong>Ideal para:</strong> ${escaparHTML(perfume.ocasion)}</p>` : "";
+}
+
 // Botones de compra (sellado y decants) que comparten la tarjeta y la vista de detalle.
 // Sin stock, el frasco se puede encargar igual y se ve su precio; los decants no dependen de ese stock.
 // Una presentacion sin precio cargado (0) no se puede agregar al carrito: el frasco se consulta por WhatsApp.
@@ -47,6 +52,7 @@ function crearTarjetaHTML(perfume) {
 			<span class="category">${escaparHTML(etiquetaClasificacion(perfume))}</span>
 			<h3 class="perfume-name"><a class="enlace-detalle" href="${escaparHTML(enlace)}" data-id="${id}">${nombre}</a></h3>
 			<p class="description">${escaparHTML(perfume.descripcion)}</p>
+			${ocasionHTML(perfume)}
 			<a class="enlace-detalle ver-detalle" href="${escaparHTML(enlace)}" data-id="${id}" aria-label="Ver detalle de ${nombre}">Ver detalle</a>
 			${accionesCarritoHTML(perfume)}
 		</article>`;

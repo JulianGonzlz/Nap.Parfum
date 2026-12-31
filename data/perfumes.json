@@ -7,7 +7,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Dulce y especiado: jengibre y pimienta rosa sobre praliné, cacao y vainilla.",
+        "ocasion": "Salidas de noche y días frescos",
         "notas": {
             "salida": [
                 "jengibre",
@@ -48,7 +49,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Pera y mandarina jugosas con flores dulces y un fondo suave de frambuesa y vainilla.",
+        "ocasion": "Uso diario y salidas con amigas",
         "notas": {
             "salida": [
                 "mandarina",
@@ -87,7 +89,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cítricos y durazno que se abren en rosa y lichi, con un final elegante de pachulí.",
+        "ocasion": "Oficina, reuniones y eventos",
         "notas": {
             "salida": [
                 "bergamota",
@@ -130,7 +133,8 @@
         "categoria": "arabe",
         "marca": "Maison Alhambra",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cereza negra y azafrán con rosa y violeta, sobre un fondo intenso de mirra e incienso.",
+        "ocasion": "Citas y noches de invierno",
         "notas": {
             "salida": [
                 "cereza negra",
@@ -172,7 +176,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Un postre en frasco: caramelo, leche y miel con vainilla y praliné.",
+        "ocasion": "Meriendas, citas y días fríos",
         "notas": {
             "salida": [
                 "caramelo",
@@ -211,7 +216,8 @@
         "categoria": "arabe",
         "marca": "Zimaya",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Fresco y floral: ruibarbo y toronja con rosa, jazmín y un fondo limpio de almizcle.",
+        "ocasion": "Uso diario y salidas de tarde",
         "notas": {
             "salida": [
                 "ruibarbo",
@@ -252,7 +258,8 @@
         "categoria": "arabe",
         "marca": "Maison Alhambra",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Pera fresca y flores con un toque de cuero, suavizado por vainilla y ámbar.",
+        "ocasion": "Salidas de tarde y cenas",
         "notas": {
             "salida": [
                 "pera",
@@ -291,7 +298,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Un ramo de flores blancas y rosa con granada, sobre almizcle blanco y sándalo.",
+        "ocasion": "Casamientos, eventos y ocasiones especiales",
         "notas": {
             "salida": [
                 "frutas",
@@ -337,7 +345,8 @@
         "categoria": "arabe",
         "marca": "Hawas",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Frutos rojos y lichi con rosa e incienso, sobre vainilla y ámbar gris.",
+        "ocasion": "Salidas de noche y fiestas",
         "notas": {
             "salida": [
                 "frutas rojas",
@@ -377,7 +386,8 @@
         "categoria": "arabe",
         "marca": "Maison Alhambra",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Grosellas y pera con iris y azahar, y un final dulce de praliné y vainilla.",
+        "ocasion": "Todo el día, del trabajo a la cena",
         "notas": {
             "salida": [
                 "grosellas negras",
@@ -417,7 +427,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Frambuesa y lichi con peonía y rosa blanca. Liviano, femenino y alegre.",
+        "ocasion": "Uso diario, primavera y verano",
         "notas": {
             "salida": [
                 "frambuesa",
@@ -456,7 +467,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Frutos rojos con cacao y vainilla. Cremoso, dulce y envolvente.",
+        "ocasion": "Citas y noches frescas",
         "notas": {
             "salida": [
                 "bayas rojas",
@@ -496,7 +508,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Dulce y empolvado, con almendra y vainilla sobre un fondo suave de almizcle.",
+        "ocasion": "Uso diario y tardes de otoño",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -534,7 +547,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Lichi, durazno y frambuesa con un ramo floral y un fondo de caramelo y vainilla.",
+        "ocasion": "Salidas de día, primavera y verano",
         "notas": {
             "salida": [
                 "lichi",
@@ -580,7 +594,8 @@
         "categoria": "arabe",
         "marca": "Al Wataniah",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Mandarina y pimienta rosa con cacao y jazmín, sobre vainilla y haba tonka.",
+        "ocasion": "Salidas de noche y días frescos",
         "notas": {
             "salida": [
                 "pimienta rosa",
@@ -619,7 +634,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Tarta de limón con merengue, azahar y vainilla. Dulce y luminoso.",
+        "ocasion": "Uso diario, tardes de primavera y verano",
         "notas": {
             "salida": [
                 "tarta de limón merengada"
@@ -653,7 +669,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Caramelo de fresa y grosellas con gardenia y vainilla. Dulce y divertido.",
+        "ocasion": "Salidas con amigas y uso diario",
         "notas": {
             "salida": [
                 "grosellas negras",
@@ -692,7 +709,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Fresa, malvavisco y chocolate con flores blancas, vainilla y caramelo.",
+        "ocasion": "Citas y salidas de noche",
         "notas": {
             "salida": [
                 "s'mores de fresa",
@@ -731,7 +749,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Durazno y jazmín con caramelo y ámbar, sobre sándalo cremoso.",
+        "ocasion": "Oficina, uso diario y cenas",
         "notas": {
             "salida": [
                 "jazmín",
@@ -768,7 +787,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cremoso, dulce y tropical, con un toque floral y empolvado.",
+        "ocasion": "Uso diario en cualquier época",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -808,7 +828,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Mango, coco y maracuyá con flores blancas y vainilla. Puro verano.",
+        "ocasion": "Vacaciones, playa y días de calor",
         "notas": {
             "salida": [
                 "mango",
@@ -848,7 +869,8 @@
         "categoria": "arabe",
         "marca": "Afnan",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Dulce y especiado: vainilla, canela y lavanda sobre ámbar cálido.",
+        "ocasion": "Salidas de noche, boliche y citas",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -888,7 +910,8 @@
         "categoria": "arabe",
         "marca": "Afnan",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cardamomo y nuez moscada con cuero y lavanda, sobre vainilla y pachulí.",
+        "ocasion": "Noches de invierno y citas",
         "notas": {
             "salida": [
                 "cardamomo",
@@ -929,7 +952,8 @@
         "categoria": "arabe",
         "marca": "Afnan",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Coñac, manzana y pitahaya con tofe y gamuza, sobre haba tonka.",
+        "ocasion": "Fiestas y salidas de noche",
         "notas": {
             "salida": [
                 "pitahaya",
@@ -974,7 +998,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Pimienta negra, tabaco y café con un fondo cálido de vainilla y ámbar.",
+        "ocasion": "Noches frías y salidas",
         "notas": {
             "salida": [
                 "pimienta negra",
@@ -1016,7 +1041,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Lavanda y pimienta rosa con cacao, sobre vainilla bourbon y ámbar.",
+        "ocasion": "Cenas y citas de otoño e invierno",
         "notas": {
             "salida": [
                 "lavanda",
@@ -1056,7 +1082,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Azafrán y pimienta rosa con tabaco y vainilla, sobre incienso y ámbar.",
+        "ocasion": "Eventos de noche y días fríos",
         "notas": {
             "salida": [
                 "pimienta rosa",
@@ -1097,7 +1124,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Pimienta negra, tabaco y café con un fondo cálido de vainilla y ámbar.",
+        "ocasion": "Noches frías y salidas",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -1124,7 +1152,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Notas marinas y lavanda con canela, sobre sándalo y haba tonka.",
+        "ocasion": "Uso diario y salidas de verano",
         "notas": {
             "salida": [
                 "notas marinas",
@@ -1165,7 +1194,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Ciruela y castaña con especias, sobre sándalo y ámbar empolvado.",
+        "ocasion": "Cenas y noches de otoño e invierno",
         "notas": {
             "salida": [
                 "ciruela mirabel",
@@ -1205,7 +1235,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cítricos, menta y jengibre con un fondo elegante de incienso y maderas.",
+        "ocasion": "Oficina, reuniones y todo el día",
         "notas": {
             "salida": [
                 "toronja",
@@ -1252,7 +1283,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Piña y cítricos con abedul ahumado, sobre ámbar gris y almizcle.",
+        "ocasion": "Oficina, eventos y salidas",
         "notas": {
             "salida": [
                 "piña",
@@ -1293,7 +1325,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Piña y pera con toques especiados, sobre maderas, musgo y ámbar.",
+        "ocasion": "Eventos importantes y noches especiales",
         "notas": {
             "salida": [
                 "piña",
@@ -1343,7 +1376,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Bergamota y pimienta rosa con lavanda y vetiver, sobre ámbar y cedro.",
+        "ocasion": "Trabajo y uso diario",
         "notas": {
             "salida": [
                 "bergamota",
@@ -1389,7 +1423,8 @@
         "categoria": "arabe",
         "marca": "Al Haramain Amber Oud",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Azafrán y oud con rosa de Bulgaria, sobre ámbar y haba tonka.",
+        "ocasion": "Eventos de noche y ocasiones especiales",
         "notas": {
             "salida": [
                 "azafrán",
@@ -1430,7 +1465,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Manzana y jengibre con lavanda y salvia, sobre haba tonka y cedro.",
+        "ocasion": "Oficina, uso diario y salidas",
         "notas": {
             "salida": [
                 "manzana",
@@ -1472,7 +1508,8 @@
         "categoria": "arabe",
         "marca": "Hawas",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Piña, bergamota y toronja con maderas y jazmín, sobre musgo y ámbar.",
+        "ocasion": "Salidas y uso diario",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -1499,7 +1536,8 @@
         "categoria": "arabe",
         "marca": "Hawas",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Salvia y notas marinas con jazmín, sobre ámbar y un toque mineral.",
+        "ocasion": "Tardes y noches de verano",
         "notas": {
             "salida": [
                 "esclarea"
@@ -1536,7 +1574,8 @@
         "categoria": "arabe",
         "marca": "Hawas",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Manzana y cítricos helados con anís y ciruela, sobre almizcle y maderas.",
+        "ocasion": "Días de calor, deporte y uso diario",
         "notas": {
             "salida": [
                 "manzana",
@@ -1578,7 +1617,8 @@
         "categoria": "arabe",
         "marca": "Hawas",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Piña y naranja con lavanda y ámbar, sobre haba tonka y almizcle.",
+        "ocasion": "Vacaciones y salidas de verano",
         "notas": {
             "salida": [
                 "piña",
@@ -1619,7 +1659,8 @@
         "categoria": "arabe",
         "marca": "Hawas",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Lima y manzana verde con romero, pachulí y ámbar. Fresco y vibrante.",
+        "ocasion": "Uso diario, primavera y verano",
         "notas": {
             "salida": [
                 "lima",
@@ -1653,7 +1694,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Piña y crème brûlée con canela, sobre vainilla y sándalo.",
+        "ocasion": "Citas y noches frescas",
         "notas": {
             "salida": [
                 "piña",
@@ -1694,7 +1736,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Manzana y cardamomo con lavanda y tabaco, sobre cuero y haba tonka.",
+        "ocasion": "Salidas de noche y días frescos",
         "notas": {
             "salida": [
                 "bergamota",
@@ -1735,7 +1778,8 @@
         "categoria": "arabe",
         "marca": "Maison Alhambra",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Jengibre y toronja con notas acuáticas y salvia, sobre ámbar.",
+        "ocasion": "Oficina y días de calor",
         "notas": {
             "salida": [
                 "jengibre",
@@ -1776,7 +1820,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Canela, vainilla y notas dulces, con un fondo de ámbar y maderas.",
+        "ocasion": "Citas y noches de invierno",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -1814,7 +1859,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Café, canela y cardamomo con praliné y vainilla. Cálido y goloso.",
+        "ocasion": "Días fríos, cenas y citas",
         "notas": {
             "salida": [
                 "canela",
@@ -1856,7 +1902,8 @@
         "categoria": "arabe",
         "marca": "French Avenue",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Canela, cardamomo y azahar con vainilla bourbon, sobre praliné y maderas.",
+        "ocasion": "Citas y noches de otoño e invierno",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -1883,7 +1930,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Mandarina y caramelo con vainilla y ámbar. Dulce, cítrico y llamativo.",
+        "ocasion": "Salidas y fiestas",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -1920,7 +1968,8 @@
         "categoria": "arabe",
         "marca": "Maison Alhambra",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Bergamota y lavanda con iris y gamuza, sobre vetiver y un toque de caramelo.",
+        "ocasion": "Oficina y cenas",
         "notas": {
             "salida": [
                 "bergamota",
@@ -1963,7 +2012,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Melón, piña y cítricos con notas verdes, sobre almizcle y vainilla.",
+        "ocasion": "Uso diario y días de calor",
         "notas": {
             "salida": [
                 "notas verdes",
@@ -2005,7 +2055,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cítricos, menta y jengibre con piña y salvia, sobre cedro y vetiver.",
+        "ocasion": "Oficina, deporte y uso diario",
         "notas": {
             "salida": [
                 "naranja",
@@ -2049,7 +2100,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Azafrán y nuez moscada con oud y pachulí. Intenso y con mucha presencia.",
+        "ocasion": "Eventos de noche e invierno",
         "notas": {
             "salida": [
                 "azafrán",
@@ -2088,7 +2140,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Piña y azafrán con abeto y jazmín, sobre cedro, ámbar y oud.",
+        "ocasion": "Salidas de noche y uso diario",
         "notas": {
             "salida": [
                 "piña",
@@ -2126,7 +2179,8 @@
         "categoria": "arabe",
         "marca": "Afnan",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cuero y especias con violeta, rosa y oud, sobre sándalo y vetiver.",
+        "ocasion": "Reuniones formales y eventos de noche",
         "notas": {
             "salida": [
                 "cuero",
@@ -2168,7 +2222,8 @@
         "categoria": "arabe",
         "marca": "Rayhaan",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Castaña y especias con salvia y lavandín, sobre cuero, oud y vainilla.",
+        "ocasion": "Cenas y noches de invierno",
         "notas": {
             "salida": [
                 "castaña",
@@ -2208,7 +2263,8 @@
         "categoria": "arabe",
         "marca": "Rayhaan",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Lavanda y limón con miel y canela, sobre vainilla y hojas de tabaco.",
+        "ocasion": "Citas y salidas elegantes",
         "notas": {
             "salida": [
                 "lavanda",
@@ -2249,7 +2305,8 @@
         "categoria": "arabe",
         "marca": "Maison Alhambra",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Bergamota y lavanda con pimienta de Sichuan, sobre ambroxan y vainilla.",
+        "ocasion": "Uso diario, en cualquier ocasión",
         "notas": {
             "salida": [
                 "bergamota"
@@ -2287,7 +2344,8 @@
         "categoria": "arabe",
         "marca": "Afnan",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Piña, manzana y bergamota con abedul, sobre musgo y ámbar gris.",
+        "ocasion": "Trabajo, eventos y salidas",
         "notas": {
             "salida": [
                 "piña",
@@ -2328,7 +2386,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Lavanda y menta con vainilla y tabaco, sobre haba tonka y benjuí.",
+        "ocasion": "Citas y salidas de noche",
         "notas": {
             "salida": [
                 "lavanda",
@@ -2368,7 +2427,8 @@
         "categoria": "arabe",
         "marca": "Afnan",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cítricos brillantes con maderas y ámbar, sobre almizcle y especias.",
+        "ocasion": "Oficina, uso diario y verano",
         "notas": {
             "salida": [
                 "cítricos"
@@ -2405,7 +2465,7 @@
         "categoria": "arabe",
         "marca": "Emper",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Perfume masculino de Emper en frasco de 100 ml.",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -2432,7 +2492,8 @@
         "categoria": "arabe",
         "marca": "Maison Alhambra",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Manzana y jengibre con salvia y enebro, sobre haba tonka y cedro.",
+        "ocasion": "Oficina, uso diario y salidas",
         "notas": {
             "salida": [
                 "manzana",
@@ -2474,7 +2535,8 @@
         "categoria": "arabe",
         "marca": "Maison Alhambra",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Toronja y manzana con lavanda y salvia, sobre cedro, incienso y haba tonka.",
+        "ocasion": "Reuniones, cenas y salidas",
         "notas": {
             "salida": [
                 "toronja",
@@ -2516,7 +2578,8 @@
         "categoria": "arabe",
         "marca": "Afnan",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Piña, manzana y mandarina con cedro y vainilla, sobre caramelo y ámbar gris.",
+        "ocasion": "Fiestas y salidas de noche",
         "notas": {
             "salida": [
                 "mandarina",
@@ -2557,7 +2620,8 @@
         "categoria": "arabe",
         "marca": "Aramain",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Melón y piña con un acorde goloso, sobre vainilla, almizcle y maderas.",
+        "ocasion": "Salidas, fiestas y ocasiones especiales",
         "notas": {
             "salida": [
                 "bergamota",
@@ -2597,7 +2661,8 @@
         "categoria": "arabe",
         "marca": "Aramain",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Melón, piña y mandarina con notas verdes, sobre almizcle y vainilla.",
+        "ocasion": "Vacaciones y días de calor",
         "notas": {
             "salida": [
                 "notas verdes",
@@ -2639,7 +2704,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Manzana, lichi y rosa con ciruela y jazmín, sobre vainilla y pachulí.",
+        "ocasion": "Salidas de noche y eventos",
         "notas": {
             "salida": [
                 "manzana",
@@ -2678,7 +2744,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Pimienta rosa con rosas y jazmín, sobre oud, ámbar y vainilla.",
+        "ocasion": "Eventos y noches especiales",
         "notas": {
             "salida": [
                 "pimienta rosa",
@@ -2717,7 +2784,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Lavanda y salvia con ciruela y palo santo, sobre sándalo.",
+        "ocasion": "Cenas y tardes de otoño",
         "notas": {
             "salida": [
                 "lavanda",
@@ -2756,7 +2824,8 @@
         "categoria": "arabe",
         "marca": "Emper",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Violeta y cardamomo con iris, sobre cuero, papiro, sándalo y cedro.",
+        "ocasion": "Reuniones y noches elegantes",
         "notas": {
             "salida": [
                 "violeta",
@@ -2795,7 +2864,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Brisa marina, sal y limón con iris, sobre ámbar gris y musgo.",
+        "ocasion": "Verano, playa y uso diario",
         "notas": {
             "salida": [
                 "notas marinas",
@@ -2834,7 +2904,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Manzana y bergamota con canela y maderas, sobre vainilla y almizcle.",
+        "ocasion": "Uso diario y salidas de otoño",
         "notas": {
             "salida": [
                 "manzana",
@@ -2871,7 +2942,8 @@
         "categoria": "arabe",
         "marca": "Riiffs",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Menta, limón y un acorde helado con té y jengibre, sobre cedro.",
+        "ocasion": "Días de calor, deporte y oficina",
         "notas": {
             "salida": [
                 "menta",
@@ -2913,7 +2985,8 @@
         "categoria": "arabe",
         "marca": "Rayhaan",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Mango, piña y coco con brisa marina, sobre sándalo y almizcle.",
+        "ocasion": "Vacaciones, playa y verano",
         "notas": {
             "salida": [
                 "mango",
@@ -2954,7 +3027,8 @@
         "categoria": "arabe",
         "marca": "Rayhaan",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Lima y leche de coco con caña de azúcar y flores, sobre ron y haba tonka.",
+        "ocasion": "Vacaciones y noches de verano",
         "notas": {
             "salida": [
                 "lima",
@@ -2997,7 +3071,8 @@
         "categoria": "arabe",
         "marca": "Maison Alhambra",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cardamomo y pimienta con oud y sándalo, sobre haba tonka y vainilla.",
+        "ocasion": "Eventos formales y noches de invierno",
         "notas": {
             "salida": [
                 "cardamomo",
@@ -3037,7 +3112,7 @@
         "categoria": "arabe",
         "marca": "Bidaya",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Perfume unisex de Bidaya en frasco de 100 ml.",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -3064,7 +3139,8 @@
         "categoria": "arabe",
         "marca": "French Avenue",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Mango, limón y jengibre con praliné y jazmín, sobre haba tonka y cedro.",
+        "ocasion": "Salidas y fiestas",
         "notas": {
             "salida": [
                 "mango",
@@ -3106,7 +3182,8 @@
         "categoria": "arabe",
         "marca": "Armaf",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Canela y manzana con lavanda y azahar, sobre vainilla, tabaco y haba tonka.",
+        "ocasion": "Salidas de noche y días frescos",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -3133,7 +3210,8 @@
         "categoria": "arabe",
         "marca": "Lattafa",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Coco, piña y cítricos con flores tropicales, sobre vainilla y sándalo.",
+        "ocasion": "Vacaciones, playa y días de calor",
         "notas": {
             "salida": [
                 "coco",
@@ -3174,7 +3252,8 @@
         "categoria": "arabe",
         "marca": "Rayhaan",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Menta y bergamota con lavanda y benjuí, sobre vainilla y haba tonka.",
+        "ocasion": "Citas y salidas de noche",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -3201,7 +3280,8 @@
         "categoria": "disenador",
         "marca": "Dolce & Gabbana",
         "genero": "femenino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Limón y manzana con jazmín y bambú, sobre cedro y almizcle. Fresco y luminoso.",
+        "ocasion": "Uso diario y días de verano",
         "notas": {
             "salida": [
                 "limón de Sicilia",
@@ -3242,7 +3322,8 @@
         "categoria": "disenador",
         "marca": "Paco Rabanne",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Ciruela y cítricos con avellana y miel, sobre maderas y pachulí.",
+        "ocasion": "Fiestas y salidas de noche",
         "notas": {
             "salida": [
                 "ciruela",
@@ -3287,7 +3368,8 @@
         "categoria": "disenador",
         "marca": "Giorgio Armani",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Notas marinas y bergamota con romero y salvia, sobre incienso y pachulí.",
+        "ocasion": "Oficina, reuniones y verano",
         "notas": {
             "salida": [
                 "notas marinas",
@@ -3325,7 +3407,8 @@
         "categoria": "disenador",
         "marca": "Paco Rabanne",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Limón y salvia con canela y praliné, sobre pachulí y ámbar negro.",
+        "ocasion": "Recitales, salidas y noches",
         "notas": {
             "salida": [
                 "limón de Calabria",
@@ -3367,7 +3450,8 @@
         "categoria": "disenador",
         "marca": "Carolina Herrera",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Pimienta rosa y lavanda con ciruela negra, sobre trufa, vetiver y cedro.",
+        "ocasion": "Citas y salidas elegantes",
         "notas": {
             "salida": [
                 "pimienta rosa",
@@ -3405,7 +3489,8 @@
         "categoria": "disenador",
         "marca": "Dior",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Iris de la Toscana con almizcle y cedro. Sobrio, empolvado y muy elegante.",
+        "ocasion": "Eventos formales y cenas",
         "notas": {
             "salida": [
                 "iris de la Toscana"
@@ -3439,7 +3524,8 @@
         "categoria": "disenador",
         "marca": "Dumont",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Manzana y sandía con lavanda, sobre ámbar, sándalo y pachulí.",
+        "ocasion": "Uso diario y salidas",
         "notas": {
             "salida": [
                 "manzana",
@@ -3479,7 +3565,8 @@
         "categoria": "disenador",
         "marca": "Jean Paul Gaultier",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Lavanda y menta con vainilla y benjuí, sobre miel, haba tonka y tabaco.",
+        "ocasion": "Citas y noches de invierno",
         "notas": {
             "salida": [
                 "lavanda",
@@ -3517,7 +3604,8 @@
         "categoria": "disenador",
         "marca": "Jean Paul Gaultier",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Bergamota fresca con madera de coco y haba tonka. Tropical y seductor.",
+        "ocasion": "Vacaciones y noches de verano",
         "notas": {
             "salida": [
                 "bergamota"
@@ -3551,7 +3639,8 @@
         "categoria": "disenador",
         "marca": "Dior",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Bergamota y pimienta con lavanda, sobre ambroxan y cedro. Fresco y potente.",
+        "ocasion": "Todo uso: oficina, día y noche",
         "notas": {
             "salida": [
                 "bergamota de Calabria",
@@ -3594,7 +3683,8 @@
         "categoria": "disenador",
         "marca": "Dolce & Gabbana",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Naranja sanguina y limón con higo y azafrán, sobre cuero y maderas.",
+        "ocasion": "Cenas, eventos y reuniones",
         "notas": {
             "salida": [
                 "naranja sanguina",
@@ -3631,7 +3721,8 @@
         "categoria": "disenador",
         "marca": "Dumont",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Enebro e iris con mirra y pachulí, sobre miel, vainilla y cuero.",
+        "ocasion": "Cenas y noches frescas",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -3658,7 +3749,8 @@
         "categoria": "disenador",
         "marca": "Jean Paul Gaultier",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cardamomo y lavanda con iris, sobre vainilla y maderas orientales.",
+        "ocasion": "Citas y eventos de noche",
         "notas": {
             "salida": [
                 "cardamomo"
@@ -3695,7 +3787,8 @@
         "categoria": "disenador",
         "marca": "Giorgio Armani",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Vainilla, tofe y canela con pimienta rosa, sobre ámbar y haba tonka.",
+        "ocasion": "Citas y noches de invierno",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -3738,7 +3831,8 @@
         "categoria": "disenador",
         "marca": "Valentino",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Lavanda y vainilla con un fondo amaderado de vetiver.",
+        "ocasion": "Citas y salidas elegantes de noche",
         "notas": {
             "salida": [],
             "corazon": [],
@@ -3778,7 +3872,8 @@
         "categoria": "disenador",
         "marca": "Valentino",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Cardamomo y lavanda con coco cremoso y maderas ambaradas.",
+        "ocasion": "Citas y salidas de noche",
         "notas": {
             "salida": [
                 "cardamomo"
@@ -3813,7 +3908,8 @@
         "categoria": "disenador",
         "marca": "Versace",
         "genero": "masculino",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Menta, manzana verde y limón con haba tonka, sobre vainilla y cedro.",
+        "ocasion": "Boliche, fiestas y citas",
         "notas": {
             "salida": [
                 "menta",
@@ -3855,7 +3951,8 @@
         "categoria": "disenador",
         "marca": "Montale",
         "genero": "unisex",
-        "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
+        "descripcion": "Azafrán, rosa y oud con haba tonka, ámbar y azúcar. Dulce y potente.",
+        "ocasion": "Eventos de noche e invierno",
         "notas": {
             "salida": [
                 "bergamota",

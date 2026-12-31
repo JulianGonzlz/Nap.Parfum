@@ -38,6 +38,7 @@ function crearDetalleHTML(perfume) {
 				<span class="category">${escaparHTML(etiquetaClasificacion(perfume))}</span>
 				<h2 class="detalle-nombre">${escaparHTML(perfume.nombre)}</h2>
 				<p class="description">${escaparHTML(perfume.descripcion)}</p>
+				${ocasionHTML(perfume)}
 				${notasHTML(perfume)}
 				${accionesCarritoHTML(perfume)}
 			</div>
