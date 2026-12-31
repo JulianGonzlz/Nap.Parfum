@@ -343,10 +343,11 @@ function bajarHastaResultados() {
 // El catalogo se carga al inicio para que las dos vistas usen los mismos datos.
 async function cargarPerfumes() {
 	try {
-		const respuesta = await fetch("data/perfumes.json");
+		const [respuesta, precios] = await Promise.all([fetch("data/perfumes.json"), leerPlanilla()]);
 		if (!respuesta.ok) throw new Error("No se pudo leer el archivo");
 		const datos = await respuesta.json();
 		if (!Array.isArray(datos)) throw new Error("Formato de catalogo invalido");
+		aplicarPrecios(datos, precios);
 		perfumes = datos;
 		renderizarFiltros();
 		iniciarBruma();

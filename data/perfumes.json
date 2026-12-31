@@ -1,6 +1,7 @@
 [
     {
         "id": "angham",
+        "idExcel": 65,
         "nombre": "Angham",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -24,13 +25,13 @@
                 "almizcle"
             ]
         },
-        "precio": 54600,
+        "precio": 59800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7500,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/angham-1.webp",
@@ -40,6 +41,7 @@
     },
     {
         "id": "ansaam-gold",
+        "idExcel": 16,
         "nombre": "Ansaam Gold",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -61,13 +63,13 @@
                 "frambuesa"
             ]
         },
-        "precio": 50500,
+        "precio": 56800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10500
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/ansaam-gold-1.webp",
@@ -77,6 +79,7 @@
     },
     {
         "id": "club-de-nuit-woman",
+        "idExcel": 45,
         "nombre": "Club de Nuit Woman",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -102,13 +105,13 @@
                 "vetiver"
             ]
         },
-        "precio": 0,
+        "precio": 73500,
         "ml": 105,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 8000,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/club-de-nuit-woman-1.webp",
@@ -118,6 +121,7 @@
     },
     {
         "id": "avant-ruby",
+        "idExcel": 49,
         "nombre": "Avant Ruby",
         "categoria": "arabe",
         "marca": "Maison Alhambra",
@@ -142,13 +146,13 @@
                 "incienso"
             ]
         },
-        "precio": 0,
+        "precio": 43000,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/avant-ruby-1.webp",
@@ -158,6 +162,7 @@
     },
     {
         "id": "eclaire-lattafa",
+        "idExcel": 48,
         "nombre": "Eclaire",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -179,13 +184,13 @@
                 "almizcle"
             ]
         },
-        "precio": 74500,
+        "precio": 77500,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13000
+            "precio5ml": 8500,
+            "precio10ml": 15000
         },
         "imagenes": [
             "assets/Unificadas/eclaire-lattafa-1.webp",
@@ -195,6 +200,7 @@
     },
     {
         "id": "fatima",
+        "idExcel": 31,
         "nombre": "Fatima",
         "categoria": "arabe",
         "marca": "Zimaya",
@@ -218,13 +224,13 @@
                 "vainilla"
             ]
         },
-        "precio": 0,
+        "precio": 51500,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/fatima-1.webp",
@@ -234,6 +240,7 @@
     },
     {
         "id": "glacier-bella",
+        "idExcel": 27,
         "nombre": "Glacier Bella",
         "categoria": "arabe",
         "marca": "Maison Alhambra",
@@ -255,13 +262,13 @@
                 "almizcle"
             ]
         },
-        "precio": 0,
+        "precio": 54000,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/glacier-bella-1.webp",
@@ -271,6 +278,7 @@
     },
     {
         "id": "fakhar-rose",
+        "idExcel": 29,
         "nombre": "Fakhar Rose",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -299,13 +307,13 @@
                 "ambroxan"
             ]
         },
-        "precio": 0,
+        "precio": 65800,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/fakhar-rose-1.webp",
@@ -315,6 +323,7 @@
     },
     {
         "id": "hawas-diva",
+        "idExcel": 15,
         "nombre": "Hawas Diva",
         "categoria": "arabe",
         "marca": "Hawas",
@@ -337,13 +346,13 @@
                 "ámbar gris"
             ]
         },
-        "precio": 79000,
+        "precio": 78900,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13000
+            "precio5ml": 8500,
+            "precio10ml": 15000
         },
         "imagenes": [
             "assets/Unificadas/hawas-diva-1.webp",
@@ -353,6 +362,7 @@
     },
     {
         "id": "la-vivacite",
+        "idExcel": 59,
         "nombre": "La Vivacité",
         "categoria": "arabe",
         "marca": "Maison Alhambra",
@@ -375,13 +385,13 @@
                 "vainilla"
             ]
         },
-        "precio": 0,
+        "precio": 58100,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/la-vivacite-1.webp",
@@ -391,6 +401,7 @@
     },
     {
         "id": "mayar",
+        "idExcel": 30,
         "nombre": "Mayar",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -412,13 +423,13 @@
                 "almizcle"
             ]
         },
-        "precio": 0,
+        "precio": 51500,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/mayar-1.webp",
@@ -428,6 +439,7 @@
     },
     {
         "id": "nebras-lattafa",
+        "idExcel": 62,
         "nombre": "Nebras Pride",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -450,13 +462,13 @@
                 "almizcle"
             ]
         },
-        "precio": 66000,
+        "precio": 68400,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 12000
+            "precio5ml": 8000,
+            "precio10ml": 14500
         },
         "imagenes": [
             "assets/Unificadas/nebras-lattafa-1.webp",
@@ -466,6 +478,7 @@
     },
     {
         "id": "noble-blush",
+        "idExcel": 57,
         "nombre": "Noble Blush",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -486,7 +499,7 @@
             "nueces",
             "afrutado"
         ],
-        "precio": 51000,
+        "precio": 58200,
         "ml": 100,
         "stock": true,
         "decant": {
@@ -502,6 +515,7 @@
     },
     {
         "id": "odyssey-lichi-lush",
+        "idExcel": 20,
         "nombre": "Odyssey Li'Chi Lush",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -530,13 +544,13 @@
                 "caramelo"
             ]
         },
-        "precio": 0,
+        "precio": 72900,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/odyssey-lichi-lush-1.webp",
@@ -546,6 +560,7 @@
     },
     {
         "id": "sabah-al-ward",
+        "idExcel": 61,
         "nombre": "Sabah al Ward",
         "categoria": "arabe",
         "marca": "Al Wataniah",
@@ -567,13 +582,13 @@
                 "pachulí"
             ]
         },
-        "precio": 45800,
+        "precio": 48600,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7000,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/sabah-al-ward-1.webp",
@@ -583,6 +598,7 @@
     },
     {
         "id": "victoria",
+        "idExcel": 60,
         "nombre": "Victoria",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -599,13 +615,13 @@
                 "vainilla"
             ]
         },
-        "precio": 0,
+        "precio": 65800,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/victoria-1.webp",
@@ -615,6 +631,7 @@
     },
     {
         "id": "yara-candy",
+        "idExcel": 51,
         "nombre": "Yara Candy",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -636,13 +653,13 @@
                 "sándalo"
             ]
         },
-        "precio": 53600,
+        "precio": 60700,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/yara-candy-1.webp",
@@ -652,6 +669,7 @@
     },
     {
         "id": "yara-elixir",
+        "idExcel": 53,
         "nombre": "Yara Elixir",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -673,13 +691,13 @@
                 "almizcle"
             ]
         },
-        "precio": 65800,
+        "precio": 64900,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 8000,
+            "precio10ml": 14000
         },
         "imagenes": [
             "assets/Unificadas/yara-elixir-1.webp",
@@ -689,6 +707,7 @@
     },
     {
         "id": "yara-moi",
+        "idExcel": 52,
         "nombre": "Yara Moi",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -708,13 +727,13 @@
                 "sándalo"
             ]
         },
-        "precio": 53600,
+        "precio": 60000,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7500,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/yara-moi-1.webp",
@@ -724,6 +743,7 @@
     },
     {
         "id": "yara-rosa",
+        "idExcel": 50,
         "nombre": "Yara Rosa",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -746,13 +766,13 @@
             "amaderado",
             "cítrico"
         ],
-        "precio": 59100,
+        "precio": 61900,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/yara-rosa-1.webp",
@@ -800,6 +820,7 @@
     },
     {
         "id": "9pm",
+        "idExcel": 32,
         "nombre": "9PM",
         "categoria": "arabe",
         "marca": "Afnan",
@@ -822,13 +843,13 @@
             "fresco",
             "atalcado"
         ],
-        "precio": 59900,
+        "precio": 60700,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/9pm-1.webp",
@@ -838,6 +859,7 @@
     },
     {
         "id": "9pm-elixir",
+        "idExcel": 34,
         "nombre": "9PM Elixir",
         "categoria": "arabe",
         "marca": "Afnan",
@@ -861,13 +883,13 @@
                 "heliántemo"
             ]
         },
-        "precio": 75500,
+        "precio": 78600,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13000
+            "precio5ml": 8500,
+            "precio10ml": 15000
         },
         "imagenes": [
             "assets/Unificadas/9pm-elixir-1.webp",
@@ -877,6 +899,7 @@
     },
     {
         "id": "9pm-night-out",
+        "idExcel": 33,
         "nombre": "9PM Night Out",
         "categoria": "arabe",
         "marca": "Afnan",
@@ -904,13 +927,13 @@
                 "pachulí"
             ]
         },
-        "precio": 101300,
+        "precio": 105300,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 8500,
-            "precio10ml": 15000
+            "precio5ml": 10000,
+            "precio10ml": 18000
         },
         "imagenes": [
             "assets/Unificadas/9pm-night-out-1.webp",
@@ -920,6 +943,7 @@
     },
     {
         "id": "asad",
+        "idExcel": 37,
         "nombre": "Asad",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -944,13 +968,13 @@
                 "ládano"
             ]
         },
-        "precio": 62000,
+        "precio": 65800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/asad-1.webp",
@@ -960,6 +984,12 @@
     },
     {
         "id": "asad-bourboun",
+        "idExcel": 64,
+        "excelSinActualizar": [
+            83300,
+            7500,
+            13000
+        ],
         "nombre": "Asad Bourboun",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -998,6 +1028,7 @@
     },
     {
         "id": "asad-elixir",
+        "idExcel": 39,
         "nombre": "Asad Elixir",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -1021,13 +1052,13 @@
                 "cachemira"
             ]
         },
-        "precio": 69000,
+        "precio": 70800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 8500,
+            "precio10ml": 15000
         },
         "imagenes": [
             "assets/Unificadas/asad-elixir-1.webp",
@@ -1037,6 +1068,7 @@
     },
     {
         "id": "asad-lattafa",
+        "idExcel": 37,
         "nombre": "Asad Lattafa",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -1047,13 +1079,13 @@
             "corazon": [],
             "fondo": []
         },
-        "precio": 62000,
+        "precio": 65800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/asad-lattafa-1.webp"
@@ -1062,6 +1094,12 @@
     },
     {
         "id": "asad-zanazibar-limited-edition",
+        "idExcel": 38,
+        "excelSinActualizar": [
+            58000,
+            6000,
+            10900
+        ],
         "nombre": "Asad Zanazibar Limited Edition",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -1101,6 +1139,7 @@
     },
     {
         "id": "checkmate-king",
+        "idExcel": 46,
         "nombre": "Checkmate King",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -1123,13 +1162,13 @@
                 "notas balsámicas"
             ]
         },
-        "precio": 76000,
+        "precio": 81100,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13000
+            "precio5ml": 9000,
+            "precio10ml": 16000
         },
         "imagenes": [
             "assets/Unificadas/checkmate-king-1.webp",
@@ -1139,6 +1178,7 @@
     },
     {
         "id": "club-de-nuit-iconic",
+        "idExcel": 44,
         "nombre": "Club de Nuit Iconic",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -1168,13 +1208,13 @@
                 "ládano"
             ]
         },
-        "precio": 0,
+        "precio": 80700,
         "ml": 105,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 8500,
+            "precio10ml": 14000
         },
         "imagenes": [
             "assets/Unificadas/club-de-nuit-iconic-1.webp",
@@ -1184,6 +1224,7 @@
     },
     {
         "id": "club-de-nuit-intense-man",
+        "idExcel": 42,
         "nombre": "Club de Nuit Intense Man",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -1207,13 +1248,13 @@
                 "vainilla"
             ]
         },
-        "precio": 67900,
+        "precio": 65900,
         "ml": 105,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13500
+            "precio5ml": 8000,
+            "precio10ml": 14000
         },
         "imagenes": [
             "assets/Unificadas/club-de-nuit-intense-man-1.webp",
@@ -1223,6 +1264,7 @@
     },
     {
         "id": "club-de-nuit-precieux-i",
+        "idExcel": 43,
         "nombre": "Club de Nuit Precieux I",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -1255,12 +1297,12 @@
                 "vainilla"
             ]
         },
-        "precio": 103400,
+        "precio": 112702,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 15000,
+            "precio5ml": 17500,
             "precio10ml": 28000
         },
         "imagenes": [
@@ -1271,6 +1313,7 @@
     },
     {
         "id": "club-de-nuit-urban-man",
+        "idExcel": 41,
         "nombre": "Club de Nuit Urban Man",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -1304,8 +1347,8 @@
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13500
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/club-de-nuit-urban-man-1.webp",
@@ -1315,6 +1358,7 @@
     },
     {
         "id": "dubai-nigth",
+        "idExcel": 2,
         "nombre": "Dubai Nigth",
         "categoria": "arabe",
         "marca": "Al Haramain Amber Oud",
@@ -1338,13 +1382,13 @@
                 "musgo de roble"
             ]
         },
-        "precio": 99000,
+        "precio": 116800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 8500,
-            "precio10ml": 16500
+            "precio5ml": 11000,
+            "precio10ml": 20000
         },
         "imagenes": [
             "assets/Unificadas/dubai-nigth-1.webp",
@@ -1354,6 +1398,7 @@
     },
     {
         "id": "fakhar-black",
+        "idExcel": 28,
         "nombre": "Fakhar Black",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -1378,13 +1423,13 @@
                 "vetiver"
             ]
         },
-        "precio": 56000,
+        "precio": 59800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/fakhar-black-1.webp",
@@ -1394,6 +1439,12 @@
     },
     {
         "id": "hawas-black",
+        "idExcel": 10,
+        "excelSinActualizar": [
+            80000,
+            7500,
+            13000
+        ],
         "nombre": "Hawas Black",
         "categoria": "arabe",
         "marca": "Hawas",
@@ -1419,6 +1470,12 @@
     },
     {
         "id": "hawas-fire",
+        "idExcel": 13,
+        "excelSinActualizar": [
+            71000,
+            7500,
+            13000
+        ],
         "nombre": "Hawas Fire",
         "categoria": "arabe",
         "marca": "Hawas",
@@ -1454,6 +1511,7 @@
     },
     {
         "id": "hawas-ice",
+        "idExcel": 12,
         "nombre": "Hawas Ice",
         "categoria": "arabe",
         "marca": "Hawas",
@@ -1478,13 +1536,13 @@
                 "musgo"
             ]
         },
-        "precio": 73600,
+        "precio": 75000,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13500
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/hawas-ice-1.webp",
@@ -1494,6 +1552,7 @@
     },
     {
         "id": "hawas-malib",
+        "idExcel": 14,
         "nombre": "Hawas Malibú",
         "categoria": "arabe",
         "marca": "Hawas",
@@ -1517,13 +1576,13 @@
                 "cachemira"
             ]
         },
-        "precio": 75000,
+        "precio": 69800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13500
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/hawas-malib-1.webp",
@@ -1533,6 +1592,7 @@
     },
     {
         "id": "hawas-verde",
+        "idExcel": 11,
         "nombre": "Hawas Verde",
         "categoria": "arabe",
         "marca": "Hawas",
@@ -1549,13 +1609,13 @@
             "corazon": [],
             "fondo": []
         },
-        "precio": 80000,
+        "precio": 77700,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13500
+            "precio5ml": 8500,
+            "precio10ml": 15000
         },
         "imagenes": [
             "assets/Unificadas/hawas-verde-1.webp",
@@ -1565,6 +1625,7 @@
     },
     {
         "id": "honor-and-glory",
+        "idExcel": 40,
         "nombre": "Honor and Glory",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -1588,13 +1649,13 @@
                 "musgo"
             ]
         },
-        "precio": 51200,
+        "precio": 54000,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 11000
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/honor-and-glory-1.webp",
@@ -1604,6 +1665,7 @@
     },
     {
         "id": "jasoor",
+        "idExcel": 67,
         "nombre": "Jasoor",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -1627,13 +1689,13 @@
                 "vetiver"
             ]
         },
-        "precio": 0,
+        "precio": 58000,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/jasoor-1.webp",
@@ -1643,6 +1705,7 @@
     },
     {
         "id": "jen-lowe-inmortel",
+        "idExcel": 79,
         "nombre": "Jen Lowe Inmortel",
         "categoria": "arabe",
         "marca": "Maison Alhambra",
@@ -1666,13 +1729,13 @@
                 "ládano"
             ]
         },
-        "precio": 55900,
+        "precio": 57900,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 11000
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/jen-lowe-inmortel-1.webp",
@@ -1682,6 +1745,7 @@
     },
     {
         "id": "khamrah",
+        "idExcel": 1,
         "nombre": "Khamrah",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -1702,13 +1766,13 @@
             "fresco especiado",
             "afrutado"
         ],
-        "precio": 57400,
+        "precio": 59800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 11000
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/khamrah-1.webp",
@@ -1758,6 +1822,7 @@
     },
     {
         "id": "liquid-brun",
+        "idExcel": 26,
         "nombre": "Liquid Brun",
         "categoria": "arabe",
         "marca": "French Avenue",
@@ -1768,13 +1833,13 @@
             "corazon": [],
             "fondo": []
         },
-        "precio": 83300,
+        "precio": 77700,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13500
+            "precio5ml": 9000,
+            "precio10ml": 15500
         },
         "imagenes": [
             "assets/Unificadas/liquid-brun-1.webp"
@@ -1783,6 +1848,12 @@
     },
     {
         "id": "mandarin-sky",
+        "idExcel": 66,
+        "excelSinActualizar": [
+            59000,
+            6000,
+            10900
+        ],
         "nombre": "Mandarin Sky",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -1818,6 +1889,7 @@
     },
     {
         "id": "moondrift-blue-intense",
+        "idExcel": 77,
         "nombre": "Moondrift Blue Intense",
         "categoria": "arabe",
         "marca": "Maison Alhambra",
@@ -1843,13 +1915,13 @@
                 "caramelo"
             ]
         },
-        "precio": 0,
+        "precio": 48500,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/moondrift-blue-intense-1.webp",
@@ -1859,6 +1931,7 @@
     },
     {
         "id": "odyssey-aqua",
+        "idExcel": 19,
         "nombre": "Odyssey Aqua",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -1883,13 +1956,13 @@
                 "vainilla"
             ]
         },
-        "precio": 59700,
+        "precio": 75300,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 8000,
+            "precio10ml": 13500
         },
         "imagenes": [
             "assets/Unificadas/odyssey-aqua-1.webp",
@@ -1899,6 +1972,7 @@
     },
     {
         "id": "odyssey-mega",
+        "idExcel": 56,
         "nombre": "Odyssey Mega",
         "categoria": "arabe",
         "marca": "Armaf",
@@ -1925,13 +1999,13 @@
                 "vetiver"
             ]
         },
-        "precio": 0,
+        "precio": 62300,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/odyssey-mega-1.webp",
@@ -1941,6 +2015,7 @@
     },
     {
         "id": "oud-for-glory",
+        "idExcel": 40,
         "nombre": "Oud for Glory",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -1962,13 +2037,13 @@
                 "almizcle"
             ]
         },
-        "precio": 51200,
+        "precio": 54000,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 11000
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/oud-for-glory-1.webp",
@@ -1978,6 +2053,7 @@
     },
     {
         "id": "qaed-al-fursan-black",
+        "idExcel": 72,
         "nombre": "Qaed al Fursan Black",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -1998,13 +2074,13 @@
                 "madera de oud"
             ]
         },
-        "precio": 43200,
+        "precio": 48600,
         "ml": 90,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 11000
+            "precio5ml": 7000,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/qaed-al-fursan-black-1.webp",
@@ -2014,6 +2090,12 @@
     },
     {
         "id": "rare-carbon",
+        "idExcel": 74,
+        "excelSinActualizar": [
+            89800,
+            7500,
+            13000
+        ],
         "nombre": "Rare Carbon",
         "categoria": "arabe",
         "marca": "Afnan",
@@ -2054,6 +2136,7 @@
     },
     {
         "id": "rayhaan-corium",
+        "idExcel": 25,
         "nombre": "Rayhaan Corium",
         "categoria": "arabe",
         "marca": "Rayhaan",
@@ -2076,13 +2159,13 @@
                 "cuero"
             ]
         },
-        "precio": 0,
+        "precio": 59600,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/rayhaan-corium-1.webp",
@@ -2092,6 +2175,7 @@
     },
     {
         "id": "rayhaan-italia",
+        "idExcel": 22,
         "nombre": "Rayhaan Italia",
         "categoria": "arabe",
         "marca": "Rayhaan",
@@ -2115,13 +2199,13 @@
                 "haba tonka"
             ]
         },
-        "precio": 97800,
+        "precio": 99600,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 8500,
-            "precio10ml": 16500
+            "precio5ml": 11000,
+            "precio10ml": 20000
         },
         "imagenes": [
             "assets/Unificadas/rayhaan-italia-1.webp",
@@ -2131,6 +2215,7 @@
     },
     {
         "id": "salvo",
+        "idExcel": 63,
         "nombre": "Salvo",
         "categoria": "arabe",
         "marca": "Maison Alhambra",
@@ -2151,13 +2236,13 @@
                 "vainilla"
             ]
         },
-        "precio": 58400,
+        "precio": 59000,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/salvo-1.webp",
@@ -2167,6 +2252,7 @@
     },
     {
         "id": "supremacy-collector-edition",
+        "idExcel": 47,
         "nombre": "Supremacy Collector Edition",
         "categoria": "arabe",
         "marca": "Afnan",
@@ -2190,13 +2276,13 @@
                 "ámbar gris"
             ]
         },
-        "precio": 124450,
+        "precio": 113900,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 10000,
-            "precio10ml": 17000
+            "precio5ml": 12000,
+            "precio10ml": 20000
         },
         "imagenes": [
             "assets/Unificadas/supremacy-collector-edition-1.webp",
@@ -2206,6 +2292,7 @@
     },
     {
         "id": "the-kindom",
+        "idExcel": 36,
         "nombre": "The Kindom",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -2233,8 +2320,8 @@
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/the-kindom-1.webp",
@@ -2244,6 +2331,7 @@
     },
     {
         "id": "turathi-blue",
+        "idExcel": 17,
         "nombre": "Turathi Blue",
         "categoria": "arabe",
         "marca": "Afnan",
@@ -2263,12 +2351,12 @@
                 "pachulí"
             ]
         },
-        "precio": 71200,
+        "precio": 80000,
         "ml": 90,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
+            "precio5ml": 7500,
             "precio10ml": 13000
         },
         "imagenes": [
@@ -2279,6 +2367,7 @@
     },
     {
         "id": "uomo-intense",
+        "idExcel": 78,
         "nombre": "Uomo Intense",
         "categoria": "arabe",
         "marca": "Emper",
@@ -2289,13 +2378,13 @@
             "corazon": [],
             "fondo": []
         },
-        "precio": 0,
+        "precio": 50500,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/uomo-intense-1.webp"
@@ -2304,6 +2393,7 @@
     },
     {
         "id": "yeah-man",
+        "idExcel": 55,
         "nombre": "Yeah! Man",
         "categoria": "arabe",
         "marca": "Maison Alhambra",
@@ -2328,13 +2418,13 @@
                 "incienso de olíbano"
             ]
         },
-        "precio": 0,
+        "precio": 50000,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/yeah-man-1.webp",
@@ -2344,6 +2434,7 @@
     },
     {
         "id": "yeah-man-parfum",
+        "idExcel": 54,
         "nombre": "Yeah! Man Parfum",
         "categoria": "arabe",
         "marca": "Maison Alhambra",
@@ -2368,13 +2459,13 @@
                 "pachulí"
             ]
         },
-        "precio": 0,
+        "precio": 50000,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/yeah-man-parfum-1.webp",
@@ -2384,6 +2475,7 @@
     },
     {
         "id": "9pm-rebel",
+        "idExcel": 35,
         "nombre": "9PM Rebel",
         "categoria": "arabe",
         "marca": "Afnan",
@@ -2407,13 +2499,13 @@
                 "almizcle"
             ]
         },
-        "precio": 0,
+        "precio": 89600,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 9000,
+            "precio10ml": 16000
         },
         "imagenes": [
             "assets/Unificadas/9pm-rebel-1.webp",
@@ -2423,6 +2515,7 @@
     },
     {
         "id": "amber-oud-gold-edition",
+        "idExcel": 3,
         "nombre": "Amber Oud Gold Edition",
         "categoria": "arabe",
         "marca": "Aramain",
@@ -2445,13 +2538,13 @@
                 "notas amaderadas"
             ]
         },
-        "precio": 98000,
+        "precio": 109200,
         "ml": 120,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 8500,
-            "precio10ml": 16500
+            "precio5ml": 9500,
+            "precio10ml": 18000
         },
         "imagenes": [
             "assets/Unificadas/amber-oud-gold-edition-1.webp",
@@ -2461,6 +2554,7 @@
     },
     {
         "id": "aqua-dubai",
+        "idExcel": 4,
         "nombre": "Aqua Dubai",
         "categoria": "arabe",
         "marca": "Aramain",
@@ -2485,13 +2579,13 @@
                 "vainilla"
             ]
         },
-        "precio": 93100,
+        "precio": 101600,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 8500,
-            "precio10ml": 15000
+            "precio5ml": 10000,
+            "precio10ml": 19000
         },
         "imagenes": [
             "assets/Unificadas/aqua-dubai-1.webp",
@@ -2501,6 +2595,7 @@
     },
     {
         "id": "badee-al-oud-sublime",
+        "idExcel": 58,
         "nombre": "Bade'e Al Oud Sublime",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -2575,6 +2670,7 @@
     },
     {
         "id": "vintage-radio",
+        "idExcel": 70,
         "nombre": "Vintage Radio",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -2596,13 +2692,13 @@
                 "amberwood"
             ]
         },
-        "precio": 0,
+        "precio": 68400,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7500,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/vintage-radio-1.webp",
@@ -2612,6 +2708,7 @@
     },
     {
         "id": "stallion-53",
+        "idExcel": 80,
         "nombre": "Stallion 53",
         "categoria": "arabe",
         "marca": "Emper",
@@ -2633,13 +2730,13 @@
                 "cedro de Virginia"
             ]
         },
-        "precio": 0,
+        "precio": 53000,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/stallion-53-1.webp",
@@ -2649,6 +2746,7 @@
     },
     {
         "id": "atlas",
+        "idExcel": 18,
         "nombre": "Atlas",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -2670,13 +2768,13 @@
                 "sándalo"
             ]
         },
-        "precio": 0,
+        "precio": 65000,
         "ml": 55,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 10000,
+            "precio10ml": 18000
         },
         "imagenes": [
             "assets/Unificadas/atlas-1.webp",
@@ -2721,6 +2819,7 @@
     },
     {
         "id": "freeze",
+        "idExcel": 75,
         "nombre": "Freeze",
         "categoria": "arabe",
         "marca": "Riiffs",
@@ -2745,13 +2844,13 @@
                 "cedro"
             ]
         },
-        "precio": 0,
+        "precio": 95980,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 10000,
+            "precio10ml": 18000
         },
         "imagenes": [
             "assets/Unificadas/freeze-1.webp",
@@ -2761,6 +2860,7 @@
     },
     {
         "id": "rayhaan-tropical-vibe",
+        "idExcel": 71,
         "nombre": "Rayhaan Tropical Vibe",
         "categoria": "arabe",
         "marca": "Rayhaan",
@@ -2784,13 +2884,13 @@
                 "vetiver"
             ]
         },
-        "precio": 0,
+        "precio": 56800,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 13000
         },
         "imagenes": [
             "assets/Unificadas/rayhaan-tropical-vibe-1.webp",
@@ -2800,31 +2900,49 @@
     },
     {
         "id": "rayhaan-plateado",
-        "nombre": "Rayhaan Plateado",
+        "idExcel": 23,
+        "nombre": "Rayhaan Aquatica",
         "categoria": "arabe",
         "marca": "Rayhaan",
         "genero": "unisex",
         "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
         "notas": {
-            "salida": [],
-            "corazon": [],
-            "fondo": []
+            "salida": [
+                "lima",
+                "leche de coco",
+                "bergamota",
+                "mandarina"
+            ],
+            "corazon": [
+                "caña de azúcar",
+                "jazmín",
+                "hibisco",
+                "gardenia"
+            ],
+            "fondo": [
+                "almizcle",
+                "ron",
+                "haba tonka",
+                "pachulí"
+            ]
         },
-        "precio": 0,
+        "precio": 57000,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
-            "assets/Unificadas/rayhaan-plateado-1.webp"
+            "assets/Unificadas/rayhaan-plateado-1.webp",
+            "assets/Unificadas/rayhaan-plateado-2.webp"
         ],
         "featured": false
     },
     {
         "id": "dark-aoud",
+        "idExcel": 8,
         "nombre": "Dark Aoud",
         "categoria": "arabe",
         "marca": "Maison Alhambra",
@@ -2847,13 +2965,13 @@
                 "ámbar gris"
             ]
         },
-        "precio": 0,
+        "precio": 50000,
         "ml": 80,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 7000,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/dark-aoud-1.webp",
@@ -2863,6 +2981,7 @@
     },
     {
         "id": "bidaya-gris",
+        "idExcel": 76,
         "nombre": "Bidaya Gris",
         "categoria": "arabe",
         "marca": "Bidaya",
@@ -2873,13 +2992,13 @@
             "corazon": [],
             "fondo": []
         },
-        "precio": 0,
+        "precio": 93600,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 9000,
+            "precio10ml": 15500
         },
         "imagenes": [
             "assets/Unificadas/bidaya-gris-1.webp"
@@ -2888,6 +3007,7 @@
     },
     {
         "id": "french-avenui",
+        "idExcel": 69,
         "nombre": "Vulcan Feu",
         "categoria": "arabe",
         "marca": "French Avenue",
@@ -2912,13 +3032,13 @@
                 "musgo"
             ]
         },
-        "precio": 83300,
+        "precio": 75400,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13500
+            "precio5ml": 8500,
+            "precio10ml": 15000
         },
         "imagenes": [
             "assets/Unificadas/french-avenui-1.webp",
@@ -2953,6 +3073,7 @@
     },
     {
         "id": "quaed-al-fursan-unlimited",
+        "idExcel": 73,
         "nombre": "Qaed al Fursan Unlimited",
         "categoria": "arabe",
         "marca": "Lattafa",
@@ -2976,13 +3097,13 @@
                 "notas dulces"
             ]
         },
-        "precio": 36400,
+        "precio": 40400,
         "ml": 90,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 6000,
-            "precio10ml": 10900
+            "precio5ml": 6500,
+            "precio10ml": 12000
         },
         "imagenes": [
             "assets/Unificadas/quaed-al-fursan-unlimited-1.webp",
@@ -2992,6 +3113,7 @@
     },
     {
         "id": "rayhaan-elixir",
+        "idExcel": 21,
         "nombre": "Rayhaan Elixir",
         "categoria": "arabe",
         "marca": "Rayhaan",
@@ -3006,7 +3128,7 @@
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": true,
+            "disponible": false,
             "precio5ml": 0,
             "precio10ml": 0
         },
@@ -3017,6 +3139,7 @@
     },
     {
         "id": "light-blue",
+        "idExcel": 95,
         "nombre": "Light Blue",
         "categoria": "disenador",
         "marca": "Dolce & Gabbana",
@@ -3040,13 +3163,13 @@
                 "ámbar"
             ]
         },
-        "precio": 0,
+        "precio": 120000,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 15000,
+            "precio10ml": 28000
         },
         "imagenes": [
             "assets/Unificadas/light-blue-1.webp",
@@ -3056,6 +3179,7 @@
     },
     {
         "id": "1-million-lucky",
+        "idExcel": 97,
         "nombre": "1 Million Lucky",
         "categoria": "disenador",
         "marca": "Paco Rabanne",
@@ -3083,13 +3207,13 @@
                 "musgo de roble"
             ]
         },
-        "precio": 0,
+        "precio": 158800,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 16000,
+            "precio10ml": 29500
         },
         "imagenes": [
             "assets/Unificadas/1-million-lucky-1.webp",
@@ -3099,6 +3223,7 @@
     },
     {
         "id": "aqua-di-gio-parfum",
+        "idExcel": 87,
         "nombre": "Aqua Di Gio Parfum",
         "categoria": "disenador",
         "marca": "Giorgio Armani",
@@ -3119,13 +3244,13 @@
                 "pachulí"
             ]
         },
-        "precio": 214700,
+        "precio": 236700,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 18000,
-            "precio10ml": 25500
+            "precio5ml": 21000,
+            "precio10ml": 39000
         },
         "imagenes": [
             "assets/Unificadas/aqua-di-gio-parfum-1.webp",
@@ -3135,6 +3260,12 @@
     },
     {
         "id": "black-xs",
+        "idExcel": 89,
+        "excelSinActualizar": [
+            111700,
+            12000,
+            21000
+        ],
         "nombre": "Black XS",
         "categoria": "disenador",
         "marca": "Paco Rabanne",
@@ -3175,6 +3306,7 @@
     },
     {
         "id": "bad-boy-cobalt",
+        "idExcel": 98,
         "nombre": "Bad Boy Cobalt",
         "categoria": "disenador",
         "marca": "Carolina Herrera",
@@ -3195,13 +3327,13 @@
                 "cedro"
             ]
         },
-        "precio": 0,
+        "precio": 180800,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 17000,
+            "precio10ml": 31000
         },
         "imagenes": [
             "assets/Unificadas/bad-boy-cobalt-1.webp",
@@ -3211,6 +3343,12 @@
     },
     {
         "id": "dior-homme-intense-parfum",
+        "idExcel": 88,
+        "excelSinActualizar": [
+            225600,
+            18000,
+            32500
+        ],
         "nombre": "Dior Homme Intense Parfum",
         "categoria": "disenador",
         "marca": "Dior",
@@ -3243,6 +3381,7 @@
     },
     {
         "id": "dumont-nitro-red",
+        "idExcel": 7,
         "nombre": "Dumont Nitro Red",
         "categoria": "disenador",
         "marca": "Dumont",
@@ -3265,13 +3404,13 @@
                 "pachulí"
             ]
         },
-        "precio": 0,
+        "precio": 77700,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 8500,
+            "precio10ml": 14500
         },
         "imagenes": [
             "assets/Unificadas/dumont-nitro-red-1.webp",
@@ -3281,6 +3420,7 @@
     },
     {
         "id": "le-male-elixir",
+        "idExcel": 93,
         "nombre": "Le Male Elixir",
         "categoria": "disenador",
         "marca": "Jean Paul Gaultier",
@@ -3301,13 +3441,13 @@
                 "tabaco"
             ]
         },
-        "precio": 0,
+        "precio": 193600,
         "ml": 125,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 17000,
+            "precio10ml": 31000
         },
         "imagenes": [
             "assets/Unificadas/le-male-elixir-1.webp",
@@ -3317,28 +3457,30 @@
     },
     {
         "id": "le-beau-paradise-garden",
-        "nombre": "Le Beau Paradise Garden",
+        "idExcel": 91,
+        "nombre": "Le Beau",
         "categoria": "disenador",
         "marca": "Jean Paul Gaultier",
         "genero": "masculino",
         "descripcion": "Fragancia elegante y versátil con un perfil contemporáneo.",
         "notas": {
-            "generales": [
-                "agua de coco",
-                "higo verde",
-                "sándalo"
+            "salida": [
+                "bergamota"
             ],
-            "salida": [],
-            "corazon": [],
-            "fondo": []
+            "corazon": [
+                "madera de coco"
+            ],
+            "fondo": [
+                "haba tonka"
+            ]
         },
-        "precio": 0,
+        "precio": 177400,
         "ml": 125,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 16000,
+            "precio10ml": 30000
         },
         "imagenes": [
             "assets/Unificadas/le-beau-paradise-garden-1.webp",
@@ -3348,6 +3490,7 @@
     },
     {
         "id": "sauvage-dior-edt",
+        "idExcel": 96,
         "nombre": "Sauvage Dior EDT",
         "categoria": "disenador",
         "marca": "Dior",
@@ -3378,7 +3521,7 @@
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 18500,
+            "precio5ml": 18000,
             "precio10ml": 33000
         },
         "imagenes": [
@@ -3389,6 +3532,7 @@
     },
     {
         "id": "dolce-gabbana-king-intense",
+        "idExcel": 94,
         "nombre": "Dolce & Gabbana King Intense",
         "categoria": "disenador",
         "marca": "Dolce & Gabbana",
@@ -3408,13 +3552,13 @@
                 "notas amaderadas"
             ]
         },
-        "precio": 170000,
+        "precio": 184500,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 15500,
-            "precio10ml": 28500
+            "precio5ml": 17000,
+            "precio10ml": 31000
         },
         "imagenes": [
             "assets/Unificadas/dolce-gabbana-king-intense-1.webp",
@@ -3424,6 +3568,7 @@
     },
     {
         "id": "dumont-nitro-white",
+        "idExcel": 6,
         "nombre": "Dumont Nitro White",
         "categoria": "disenador",
         "marca": "Dumont",
@@ -3434,13 +3579,13 @@
             "corazon": [],
             "fondo": []
         },
-        "precio": 72000,
+        "precio": 74700,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 7000,
-            "precio10ml": 13500
+            "precio5ml": 9000,
+            "precio10ml": 15000
         },
         "imagenes": [
             "assets/Unificadas/dumont-nitro-white-1.webp"
@@ -3449,6 +3594,7 @@
     },
     {
         "id": "jean-paul-gaultier",
+        "idExcel": 90,
         "nombre": "Le Male le Parfum",
         "categoria": "disenador",
         "marca": "Jean Paul Gaultier",
@@ -3468,13 +3614,13 @@
                 "notas amaderadas"
             ]
         },
-        "precio": 164600,
+        "precio": 189000,
         "ml": 125,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 15000,
-            "precio10ml": 27000
+            "precio5ml": 17000,
+            "precio10ml": 31000
         },
         "imagenes": [
             "assets/Unificadas/jean-paul-gaultier-1.webp",
@@ -3484,6 +3630,7 @@
     },
     {
         "id": "stronger-with-you",
+        "idExcel": 86,
         "nombre": "Stronger With You",
         "categoria": "disenador",
         "marca": "Giorgio Armani",
@@ -3509,13 +3656,13 @@
             "canela",
             "cálido especiado"
         ],
-        "precio": 192800,
+        "precio": 206300,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 16000,
-            "precio10ml": 31000
+            "precio5ml": 18000,
+            "precio10ml": 33000
         },
         "imagenes": [
             "assets/Unificadas/stronger-with-you-1.webp",
@@ -3525,6 +3672,7 @@
     },
     {
         "id": "valentino-uomo-born-in-roma-intense",
+        "idExcel": 81,
         "nombre": "Valentino Uomo Born In Roma Intense",
         "categoria": "disenador",
         "marca": "Valentino",
@@ -3547,13 +3695,13 @@
             "amaderado",
             "fresco especiado"
         ],
-        "precio": 262900,
+        "precio": 264800,
         "ml": 100,
         "stock": true,
         "decant": {
             "disponible": true,
-            "precio5ml": 20900,
-            "precio10ml": 40400
+            "precio5ml": 21900,
+            "precio10ml": 40000
         },
         "imagenes": [
             "assets/Unificadas/valentino-uomo-born-in-roma-intense-1.webp",
@@ -3563,6 +3711,7 @@
     },
     {
         "id": "valentino-uomo-born-in-roma-purple-melancholia",
+        "idExcel": 82,
         "nombre": "Valentino Uomo Born in Roma Purple Melancholia",
         "categoria": "disenador",
         "marca": "Valentino",
@@ -3580,13 +3729,13 @@
                 "amberwood"
             ]
         },
-        "precio": 0,
+        "precio": 266700,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 24000,
+            "precio10ml": 45000
         },
         "imagenes": [
             "assets/Unificadas/valentino-uomo-born-in-roma-purple-melancholia-1.webp",
@@ -3596,6 +3745,12 @@
     },
     {
         "id": "versace-eros",
+        "idExcel": 85,
+        "excelSinActualizar": [
+            160000,
+            16000,
+            30000
+        ],
         "nombre": "Versace Eros",
         "categoria": "disenador",
         "marca": "Versace",
@@ -3636,6 +3791,7 @@
     },
     {
         "id": "arabians-tonka",
+        "idExcel": 99,
         "nombre": "Arabians Tonka",
         "categoria": "disenador",
         "marca": "Montale",
@@ -3658,13 +3814,13 @@
                 "musgo de roble"
             ]
         },
-        "precio": 0,
+        "precio": 280000,
         "ml": 100,
         "stock": true,
         "decant": {
-            "disponible": false,
-            "precio5ml": 0,
-            "precio10ml": 0
+            "disponible": true,
+            "precio5ml": 23000,
+            "precio10ml": 42000
         },
         "imagenes": [
             "assets/Unificadas/arabians-tonka-1.webp",
