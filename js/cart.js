@@ -49,12 +49,12 @@ function normalizarCarrito(guardado) {
 	}, []);
 }
 
-// Devuelve el precio oficial de la presentacion, o null si no esta disponible.
+// Devuelve el precio oficial de la presentacion, o null si no esta disponible o no tiene precio cargado.
 function obtenerPrecioCatalogo(perfume, tipo) {
 	const decant = perfume.decant || {};
 	if (tipo !== "completo" && !decant.disponible) return null;
 	const precio = Number(tipo === "decant5ml" ? decant.precio5ml : tipo === "decant10ml" ? decant.precio10ml : perfume.precio);
-	return Number.isFinite(precio) && precio >= 0 ? precio : null;
+	return Number.isFinite(precio) && precio > 0 ? precio : null;
 }
 
 function guardarCarrito(carritoActual) {
@@ -156,7 +156,16 @@ function crearEnlaceWhatsApp(carritoActual, total) {
 		return `- ${item.nombre} (${etiqueta}) x${item.cantidad} - $${precioLinea.toLocaleString("es-AR")}`;
 	}).join("\n");
 	const mensaje = `Hola, te quiero consultar por el siguiente pedido:\n\n${detalle}\n\nTotal: $${total.toLocaleString("es-AR")}\n\nQuedo atento a la confirmación, gracias.`;
+	return enlaceWhatsApp(mensaje);
+}
+
+function enlaceWhatsApp(mensaje) {
 	return `https://wa.me/5492284232681?text=${encodeURIComponent(mensaje)}`;
+}
+
+// Consulta por un perfume que todavia no tiene precio cargado.
+function crearEnlaceConsulta(perfume) {
+	return enlaceWhatsApp(`Hola, quería consultar el precio de ${perfume.nombre} (${perfume.ml}ml). ¡Gracias!`);
 }
 
 // Abre el drawer del carrito y renderiza su contenido

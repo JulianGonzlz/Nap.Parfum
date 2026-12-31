@@ -167,6 +167,20 @@ h2 {
     padding: 0.5rem 0.75rem;
 }
 
+.consultar-precio {
+    border: 1px solid rgb(var(--lilac-light-rgb) / 0.45);
+    border-radius: 999px;
+    color: var(--lilac-light);
+    display: block;
+    padding: 0.5rem 0.75rem;
+    text-align: center;
+    text-decoration: none;
+}
+
+.consultar-precio:hover {
+    background: var(--violet-deep);
+}
+
 .add-cart-button.glass,
 .whatsapp-button.glass {
     border-color: rgb(var(--lilac-light-rgb) / 0.45);

@@ -15,11 +15,11 @@ const RANGOS_PRECIO = [
 // "color" es el que toma la bruma de la portada al elegirlo.
 const AROMAS = [
 	{ clave: "dulces", etiqueta: "Vainilla y dulces", color: [240, 214, 170], test: /vainill|caramel|praline|miel|azucar|tofe|leche|creme|s'mores|dulce|goloso/ },
-	{ clave: "citricos", etiqueta: "Cítricos", color: [214, 226, 140], test: /bergamota|limon|\blima\b|mandarina|naranja|toronja|citric|petit grain/ },
-	{ clave: "flores", etiqueta: "Flores", color: [232, 170, 214], test: /jazmin|^rosas?\b|lavanda|gardenia|azahar|flor|geranio|iris|violeta|heliotropo|lirio|ylang|frangipani/ },
-	{ clave: "frutas", etiqueta: "Frutas", color: [240, 150, 160], test: /manzana|\bpina|ciruela|melon|grosella|frut|fresa|mirabel|bayas rojas|\bpera\b|frambuesa|lichi|durazno|mango|maracuya|pitahaya|higo|\bcoco\b/ },
+	{ clave: "citricos", etiqueta: "Cítricos", color: [214, 226, 140], test: /bergamota|limon|\blima\b|mandarina|naranja|toronja|kalamanzi|citric|petit grain/ },
+	{ clave: "flores", etiqueta: "Flores", color: [232, 170, 214], test: /jazmin|^rosas?\b|lavanda|gardenia|azahar|flor|geranio|iris|violeta|heliotropo|lirio|ylang|frangipani|peonia|magnolia|madreselva|nardo|campanilla|neroli|lavandin/ },
+	{ clave: "frutas", etiqueta: "Frutas", color: [240, 150, 160], test: /manzana|\bpina|ciruela|melon|grosella|frut|fresa|mirabel|bayas rojas|\bpera\b|frambuesa|lichi|durazno|mango|maracuya|pitahaya|higo|\bcoco\b|cereza|granada|sandia/ },
 	{ clave: "especias", etiqueta: "Especias", color: [232, 150, 96], test: /canela|cardamomo|pimienta|jengibre|moscada|\banis|azafran|curcuma|especia/ },
-	{ clave: "maderas", etiqueta: "Maderas", color: [190, 160, 130], test: /cedro|vetiver|sandalo|madera|pachuli|\boud\b|abedul|abeto/ },
+	{ clave: "maderas", etiqueta: "Maderas", color: [190, 160, 130], test: /cedro|vetiver|sandalo|madera|pachuli|\boud\b|abedul|abeto|palo santo|palisandro|ebano/ },
 	{ clave: "cafe", etiqueta: "Café y cacao", color: [196, 134, 96], test: /cafe|cacao|chocolate/ },
 ];
 

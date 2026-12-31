@@ -7,15 +7,22 @@ function etiquetaClasificacion(perfume) {
 }
 
 // Botones de compra (sellado y decants) que comparten la tarjeta y la vista de detalle.
+// Una presentacion sin precio cargado (0) no se puede agregar al carrito: el frasco se consulta por WhatsApp.
 function accionesCarritoHTML(perfume) {
 	const id = escaparHTML(perfume.id);
 	const nombre = escaparHTML(perfume.nombre);
-	const decant = perfume.decant || {};
-	const opcionesHTML = decant.disponible
-		? `<div class="cart-options"><button class="cart-option" type="button" data-id="${id}" data-type="decant5ml">Decant 5ml · $${formatearPrecio(decant.precio5ml)}</button><button class="cart-option" type="button" data-id="${id}" data-type="decant10ml">Decant 10ml · $${formatearPrecio(decant.precio10ml)}</button></div>`
-		: "";
+	const decantsHTML = [["decant5ml", "Decant 5ml"], ["decant10ml", "Decant 10ml"]]
+		.map(([tipo, etiqueta]) => [tipo, etiqueta, obtenerPrecioCatalogo(perfume, tipo)])
+		.filter(([, , precio]) => precio !== null)
+		.map(([tipo, etiqueta, precio]) => `<button class="cart-option" type="button" data-id="${id}" data-type="${tipo}">${etiqueta} · $${formatearPrecio(precio)}</button>`)
+		.join("");
+	const opcionesHTML = decantsHTML ? `<div class="cart-options">${decantsHTML}</div>` : "";
+	const precioSellado = obtenerPrecioCatalogo(perfume, "completo");
+	const selladoHTML = precioSellado === null
+		? `<a class="consultar-precio" href="${escaparHTML(crearEnlaceConsulta(perfume))}" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp el precio de ${nombre}">Sellado ${escaparHTML(perfume.ml)}ml · Consultar precio</a>`
+		: `<button class="add-cart-button glass" type="button" data-id="${id}" aria-label="Agregar ${nombre} al carrito">Sellado ${escaparHTML(perfume.ml)}ml · $${formatearPrecio(precioSellado)}</button>`;
 	return `<div class="cart-actions">
-				<button class="add-cart-button glass" type="button" data-id="${id}" aria-label="Agregar ${nombre} al carrito">Sellado ${escaparHTML(perfume.ml)}ml · $${formatearPrecio(perfume.precio)}</button>
+				${selladoHTML}
 				${opcionesHTML}
 			</div>`;
 }

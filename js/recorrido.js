@@ -34,7 +34,7 @@ function recorridoHTML(perfume) {
 				<g clip-path="url(#recorrido-cuerpo)"><path class="recorrido-liquido" d="M-80 0q20-7 40 0t40 0 40 0 40 0 40 0 40 0v100H-80z" fill="currentColor" fill-opacity="0.8" stroke="none"/></g>
 				<path d="M22 38Q6 38 6 54v52q0 14 14 14h40q14 0 14-14V54q0-16-16-16zM26 3h28l6 6v9l-6 6H26l-6-6V9zM33 24v14m14-14v14"/>
 			</svg>
-			<button type="button" class="recorrido-precios">Ver precios</button>
+			<button type="button" class="recorrido-precios">${perfume.precio ? "Ver precios" : "Consultar precio"}</button>
 		</div>`;
 }
 
