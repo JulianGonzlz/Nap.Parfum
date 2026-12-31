@@ -7,6 +7,7 @@ function etiquetaClasificacion(perfume) {
 }
 
 // Botones de compra (sellado y decants) que comparten la tarjeta y la vista de detalle.
+// Sin stock, el frasco se puede encargar igual y se ve su precio; los decants no dependen de ese stock.
 // Una presentacion sin precio cargado (0) no se puede agregar al carrito: el frasco se consulta por WhatsApp.
 function accionesCarritoHTML(perfume) {
 	const id = escaparHTML(perfume.id);
@@ -17,11 +18,14 @@ function accionesCarritoHTML(perfume) {
 		.map(([tipo, etiqueta, precio]) => `<button class="cart-option" type="button" data-id="${id}" data-type="${tipo}">${etiqueta} · $${formatearPrecio(precio)}</button>`)
 		.join("");
 	const opcionesHTML = decantsHTML ? `<div class="cart-options">${decantsHTML}</div>` : "";
+	const frasco = `${perfume.stock ? "Sellado" : "Encargar perfume"} ${escaparHTML(perfume.ml)}ml`;
+	const avisoHTML = perfume.stock ? "" : `<span class="stock">Sin stock · Disponible por encargo</span>`;
 	const precioSellado = obtenerPrecioCatalogo(perfume, "completo");
 	const selladoHTML = precioSellado === null
-		? `<a class="consultar-precio" href="${escaparHTML(crearEnlaceConsulta(perfume))}" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp el precio de ${nombre}">Sellado ${escaparHTML(perfume.ml)}ml · Consultar precio</a>`
-		: `<button class="add-cart-button glass" type="button" data-id="${id}" aria-label="Agregar ${nombre} al carrito">Sellado ${escaparHTML(perfume.ml)}ml · $${formatearPrecio(precioSellado)}</button>`;
+		? `<a class="consultar-precio" href="${escaparHTML(crearEnlaceConsulta(perfume))}" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp el precio de ${nombre}">${frasco} · Consultar precio</a>`
+		: `<button class="add-cart-button glass" type="button" data-id="${id}" aria-label="${perfume.stock ? `Agregar ${nombre} al carrito` : `Encargar ${nombre}, sin stock`}">${frasco} · $${formatearPrecio(precioSellado)}</button>`;
 	return `<div class="cart-actions">
+				${avisoHTML}
 				${selladoHTML}
 				${opcionesHTML}
 			</div>`;
@@ -29,7 +33,6 @@ function accionesCarritoHTML(perfume) {
 
 // Una sola plantilla evita repetir el marcado de las tarjetas en ambas vistas.
 function crearTarjetaHTML(perfume) {
-	const claseStock = perfume.stock ? "" : " sin-stock";
 	const imagenes = Array.isArray(perfume.imagenes) ? perfume.imagenes.map(String) : [];
 	const id = escaparHTML(perfume.id);
 	const nombre = escaparHTML(perfume.nombre);
@@ -39,7 +42,7 @@ function crearTarjetaHTML(perfume) {
 		? `<div class="image-container"><img class="perfume-image${imagenes.length > 1 ? " imagen-rotativa" : ""}" src="${escaparHTML(imagenes[0])}" alt="${nombre}" loading="lazy" decoding="async" data-id="${id}" data-indice="0" data-imagenes="${escaparHTML(JSON.stringify(imagenes))}">${indicadorHTML}<div class="image-placeholder oculto" aria-hidden="true">◎</div></div>`
 		: `<div class="image-placeholder" aria-label="Imagen no disponible">◎</div>`;
 	return `
-		<article class="perfume-card${claseStock}">
+		<article class="perfume-card">
 			${imagenHTML}
 			<span class="category">${escaparHTML(etiquetaClasificacion(perfume))}</span>
 			<h3 class="perfume-name"><a class="enlace-detalle" href="${escaparHTML(enlace)}" data-id="${id}">${nombre}</a></h3>

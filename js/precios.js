@@ -6,10 +6,10 @@
 // "Precios web": copia publica, solo con los precios, de la planilla privada donde se cargan.
 const PLANILLA_ID = "1hMmbBl0ez-33A_86rCrvTv2ykqFruoR5WFowcO7h2xo";
 const PLANILLA_HOJA = "0";
-const PLANILLA_RANGO = "A1:F"; // la fila 1 tiene los titulos
-// Numero, perfume, estado, precio de venta, decant 5ml y decant 10ml.
-const PLANILLA_CONSULTA = "select A, B, C, D, E, F where A is not null";
-const PLANILLA_TITULOS = [/#/, /perfume/i, /estado/i, /venta/i, /decant 5\s*ml/i, /decant 10\s*ml/i];
+const PLANILLA_RANGO = "A1:G"; // la fila 1 tiene los titulos
+// Numero, perfume, estado, precio de venta, decant 5ml, decant 10ml y stock del frasco.
+const PLANILLA_CONSULTA = "select A, B, C, D, E, F, G where A is not null";
+const PLANILLA_TITULOS = [/#/, /perfume/i, /estado/i, /venta/i, /decant 5\s*ml/i, /decant 10\s*ml/i, /stock/i];
 const PLANILLA_ESPERA = 4000;
 // Un valor menor es un error de carga (59.800 escrito con punto se guarda como 59,8).
 const PRECIO_MINIMO = 1000;
@@ -34,6 +34,7 @@ async function leerPlanilla() {
 			clave: claveDeNombre(c[1]?.v),
 			actualizado: /^\s*actualizado/i.test(c[2]?.v ?? ""),
 			precios: [c[3], c[4], c[5]].map(leerPrecio),
+			sinStock: leerSinStock(c[6]),
 		}));
 	} catch (error) {
 		console.warn("Se usan los precios de respaldo:", error.message);
@@ -47,6 +48,11 @@ async function leerPlanilla() {
 function leerPrecio(celda) {
 	const precio = Math.round(Number(celda?.v ?? 0));
 	return Number.isFinite(precio) && precio >= PRECIO_MINIMO ? precio : 0;
+}
+
+// Hay stock solo si la planilla tiene un numero mayor que 0. Una celda vacia es sin stock.
+function leerSinStock(celda) {
+	return !(Number(celda?.v) > 0);
 }
 
 // Solo letras: asi no importan los numeros, los espacios ni las mayusculas del nombre.
@@ -68,7 +74,10 @@ function aplicarPrecios(lista, filas) {
 			fila = porId.get(perfume.idExcel);
 			if (fila && claves.has(fila.clave)) return;
 		}
-		if (!fila?.actualizado) return;
+		if (!fila) return;
+		// El stock vale siempre; los precios, solo si la fila esta actualizada.
+		perfume.stock = !fila.sinStock;
+		if (!fila.actualizado) return;
 		const [sellado, precio5ml, precio10ml] = fila.precios;
 		if (sellado) perfume.precio = sellado;
 		const decant = {

@@ -44,7 +44,7 @@ function normalizarCarrito(guardado) {
 		const perfume = perfumes.find((producto) => producto.id === item.id);
 		const precio = perfume ? obtenerPrecioCatalogo(perfume, item.tipo) : null;
 		if (precio === null) return resultado;
-		resultado.push({ id: perfume.id, nombre: perfume.nombre, tipo: item.tipo, precio, cantidad });
+		resultado.push({ id: perfume.id, nombre: perfume.nombre, tipo: item.tipo, precio, cantidad, encargo: esEncargo(perfume, item.tipo) });
 		return resultado;
 	}, []);
 }
@@ -55,6 +55,11 @@ function obtenerPrecioCatalogo(perfume, tipo) {
 	if (tipo !== "completo" && !decant.disponible) return null;
 	const precio = Number(tipo === "decant5ml" ? decant.precio5ml : tipo === "decant10ml" ? decant.precio10ml : perfume.precio);
 	return Number.isFinite(precio) && precio > 0 ? precio : null;
+}
+
+// Un frasco sin stock se pide por encargo.
+function esEncargo(perfume, tipo) {
+	return tipo === "completo" && !perfume.stock;
 }
 
 function guardarCarrito(carritoActual) {
@@ -86,7 +91,7 @@ function agregarAlCarrito(perfumeId, tipo) {
 		carritoActual.push({ id: perfume.id, nombre: perfume.nombre, tipo, precio, cantidad: 1 });
 	}
 	guardarCarrito(carritoActual);
-	mostrarToast(`${perfume.nombre} agregado al carrito`);
+	mostrarToast(`${perfume.nombre} agregado al carrito${esEncargo(perfume, tipo) ? " para encargar" : ""}`);
 }
 
 // Conecta los botones de agregar al carrito con sus handlers
@@ -109,7 +114,7 @@ function renderizarCarrito() {
 	const total = carritoActual.reduce((suma, item) => suma + item.precio * item.cantidad, 0);
 	cartContainer.innerHTML = `${carritoActual.map((item, indice) => `
 		<div class="cart-item">
-			<div><h3>${escaparHTML(item.nombre)}</h3><p>${obtenerEtiquetaTipo(item.tipo)} · $${formatearPrecio(item.precio)}</p></div>
+			<div><h3>${escaparHTML(item.nombre)}</h3><p>${obtenerEtiquetaTipo(item.tipo)}${item.encargo ? " · Por encargo" : ""} · $${formatearPrecio(item.precio)}</p></div>
 			<div class="cart-item-controls"><button type="button" class="quantity-button" data-index="${indice}" data-change="-1">−</button><span>${item.cantidad}</span><button type="button" class="quantity-button" data-index="${indice}" data-change="1">+</button><button type="button" class="remove-cart-button" data-index="${indice}">Quitar</button></div>
 		</div>`).join("")}
 		<div class="cart-total">Total: $${total.toLocaleString("es-AR")}</div>
@@ -151,7 +156,7 @@ function conectarControlesCarrito() {
 // Construye el pedido completo y lo deja escrito en una conversacion de WhatsApp.
 function crearEnlaceWhatsApp(carritoActual, total) {
 	const detalle = carritoActual.map((item) => {
-		const etiqueta = obtenerEtiquetaTipoPedido(item.tipo);
+		const etiqueta = `${obtenerEtiquetaTipoPedido(item.tipo)}${item.encargo ? ", por encargo" : ""}`;
 		const precioLinea = item.precio * item.cantidad;
 		return `- ${item.nombre} (${etiqueta}) x${item.cantidad} - $${precioLinea.toLocaleString("es-AR")}`;
 	}).join("\n");
@@ -165,7 +170,8 @@ function enlaceWhatsApp(mensaje) {
 
 // Consulta por un perfume que todavia no tiene precio cargado.
 function crearEnlaceConsulta(perfume) {
-	return enlaceWhatsApp(`Hola, quería consultar el precio de ${perfume.nombre} (${perfume.ml}ml). ¡Gracias!`);
+	const pedido = perfume.stock ? "consultar el precio de" : "encargar y consultar el precio de";
+	return enlaceWhatsApp(`Hola, quería ${pedido} ${perfume.nombre} (${perfume.ml}ml). ¡Gracias!`);
 }
 
 // Abre el drawer del carrito y renderiza su contenido
